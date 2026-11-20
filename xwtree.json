@@ -1584,12 +1584,6 @@
       "permanent": 0,
       "source_url": "https://raw.githubusercontent.com/we6jbo/AncesTaleextended/refs/heads/master/ghtree.json",
       "source_sha256": "a06ee7b5d0003e31e8ec0b56bbad54e8cb9360cc28e45b2582069de99c8b68ff"
-    },
-    {
-      "display_name": "Fri20",
-      "code": "TG207225",
-      "kind": "TG",
-      "permanent": 0
     }
   ],
   "imports": [
@@ -2731,7 +2725,7 @@
       "source_url": "https://raw.githubusercontent.com/we6jbo/AncesTaleextended/refs/heads/master/ghtree.json",
       "sha256": "a06ee7b5d0003e31e8ec0b56bbad54e8cb9360cc28e45b2582069de99c8b68ff",
       "archive_path": "C:\\Users\\161119\\source\\repos\\Pedigree\\ghtree-versions\\ghtree-github-a06ee7b5d0003e31e8ec0b56bbad54e8cb9360cc28e45b2582069de99c8b68ff.json",
-      "imported_at_utc": "2026-11-20T16:21:48.2393195Z",
+      "imported_at_utc": "2026-11-20T20:12:16.4544355Z",
       "people_added": 99,
       "identifiers_added": 99,
       "identifier_conflicts": 3,
@@ -4316,12 +4310,6 @@
       "name_permanent": 0,
       "import_source_url": "https://raw.githubusercontent.com/we6jbo/AncesTaleextended/refs/heads/master/ghtree.json",
       "import_source_sha256": "a06ee7b5d0003e31e8ec0b56bbad54e8cb9360cc28e45b2582069de99c8b68ff"
-    },
-    {
-      "person_no": 245,
-      "display_name": "Fri20",
-      "details": "",
-      "name_permanent": 0
     }
   ],
   "provisional_facts": [
@@ -12397,6 +12385,127 @@
   ],
   "record_overrides": [
     {
+      "display_name": "Lester McCabe",
+      "code": "TG708346",
+      "field": "died",
+      "original_value": "6 May 1926 Butler, Pennsylvania, USA 26 May 1985 Kittanning, Armstrong, Pennsylvania, USA",
+      "value": "26 May 1985 Kittanning, Armstrong, Pennsylvania, USA",
+      "source": "User-provided update (2026-11-20)",
+      "reason": "User-supplied information; retained as unverified until explicitly reviewed.",
+      "verified": false,
+      "recorded": false
+    },
+    {
+      "display_name": "grandpa",
+      "code": "TG879461",
+      "field": "died",
+      "original_value": "B:1925 D:pa)",
+      "value": "2015 San Diego, CA",
+      "source": "User-provided update (2026-11-20)",
+      "reason": "User-supplied information; retained as unverified until explicitly reviewed.",
+      "verified": false,
+      "recorded": false
+    },
+    {
+      "display_name": "grandma",
+      "code": "TG150984",
+      "field": "died",
+      "original_value": "D:ma)",
+      "value": "2015 San Diego, CA",
+      "source": "User-provided update (2026-11-20)",
+      "reason": "User-supplied information; retained as unverified until explicitly reviewed.",
+      "verified": false,
+      "recorded": false
+    },
+    {
+      "display_name": "Edward Mccabe",
+      "code": "TG307645",
+      "field": "died",
+      "original_value": "B:Mar1861 Scotland D:ward)",
+      "value": "1900 Pennsylvania",
+      "source": "User-provided update (2026-11-20)",
+      "reason": "User-supplied information; retained as unverified until explicitly reviewed.",
+      "verified": false,
+      "recorded": false
+    },
+    {
+      "display_name": "Olive G Stafford",
+      "code": "TG759401",
+      "field": "died",
+      "original_value": "B:30 Apr 1876 Calamus, Wisconsin D:, Iowa, USA",
+      "value": "22 May 1946 Charles City, Floyd, Iowa, USA",
+      "source": "User-provided update (2026-11-20)",
+      "reason": "User-supplied information; retained as unverified until explicitly reviewed.",
+      "verified": false,
+      "recorded": false
+    },
+    {
+      "display_name": "John Elliott",
+      "code": "TG749502",
+      "field": "died",
+      "original_value": "D:in the ledgen say that i need to investigate this person cause the person is in the family tree but i cannot figure out where - AI might be able to investigate this person (if you can can you fix the record)",
+      "value": "Unknown",
+      "source": "User-provided update (2026-11-20)",
+      "reason": "User-supplied information; retained as unverified until explicitly reviewed.",
+      "verified": false,
+      "recorded": false
+    },
+    {
+      "display_name": "Adaline A Holderman",
+      "code": "TG356814",
+      "field": "died",
+      "original_value": "B:24 Apr 1835 Marion County, Ohio, USA D:aline)",
+      "value": "28 Sep 1918 Yuma County, Colorado, USA",
+      "source": "User-provided update (2026-11-20)",
+      "reason": "User-supplied information; retained as unverified until explicitly reviewed.",
+      "verified": false,
+      "recorded": false
+    },
+    {
+      "display_name": "Barbara Beck",
+      "code": "TG835097",
+      "field": "died",
+      "original_value": "B:22 Jan 1850 Lustdorf, Russia D:all, Bon Homme, South Dakota",
+      "value": "15 July 1923 Tyndall, Bon Homme, South Dakota",
+      "source": "User-provided update (2026-11-20)",
+      "reason": "User-supplied information; retained as unverified until explicitly reviewed.",
+      "verified": false,
+      "recorded": false
+    },
+    {
+      "display_name": "Patrick Henry Shapley",
+      "code": "TG491628",
+      "field": "died",
+      "original_value": "B:10 APR 1846 Emmett, Calhoun, Michigan D:date at this time",
+      "value": "Unknown",
+      "source": "User-provided update (2026-11-20)",
+      "reason": "User-supplied information; retained as unverified until explicitly reviewed.",
+      "verified": false,
+      "recorded": false
+    },
+    {
+      "display_name": "Patrick McAvoy",
+      "code": "TG151970",
+      "field": "died",
+      "original_value": "B:abt 1797 Ireland",
+      "value": "Unknown",
+      "source": "User-provided update (2026-11-20)",
+      "reason": "User-supplied information; retained as unverified until explicitly reviewed.",
+      "verified": false,
+      "recorded": false
+    },
+    {
+      "display_name": "John Elliott",
+      "code": "TG749502",
+      "field": "born",
+      "original_value": "D:in the ledgen say that i need to investigate this person cause the person is in the family tree but i cannot figure out where - AI might be able to investigate this person (if you can can you fix the record)",
+      "value": "About 1836",
+      "source": "User-provided update (2026-11-20)",
+      "reason": "User-supplied information; retained as unverified until explicitly reviewed.",
+      "verified": false,
+      "recorded": false
+    },
+    {
       "display_name": "Charles McQuistion",
       "code": "TG972783",
       "field": "ghtree_identifier_conflict",
@@ -12443,13 +12552,6 @@
       "person2": "August Friedrich Hedtke",
       "relation": "spouse",
       "permanent": 1
-    },
-    {
-      "person1": "Fri20",
-      "person2": "Jeremiah O\u0027Neal",
-      "relation": "spouse",
-      "source": "user-entered",
-      "permanent": 0
     }
   ],
   "duplicate_reviews": [
@@ -12972,14 +13074,12 @@
       "display_name": "Jeremiah O\u0027Neal",
       "tg_number": "",
       "born": "1980",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [
         "Dudley McCabe",
         "mom"
       ],
-      "spouse": [
-        "Fri20"
-      ],
+      "spouse": [],
       "other_parents": [],
       "children": [],
       "details": "B:01 Jan 1985 San Diego, CA",
@@ -12988,7 +13088,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3591429Z"
+      "captured_at_utc": "2026-11-20T20:12:18.9960175Z"
     },
     {
       "display_name": "Dudley McCabe",
@@ -13014,7 +13114,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3592710Z"
+      "captured_at_utc": "2026-11-20T20:12:18.9962728Z"
     },
     {
       "display_name": "mom",
@@ -13040,13 +13140,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3593749Z"
+      "captured_at_utc": "2026-11-20T20:12:18.9964605Z"
     },
     {
       "display_name": "Lester McCabe",
       "tg_number": "TG708346",
-      "born": "See original notes",
-      "died": "See original notes",
+      "born": "6 May 1926",
+      "died": "26 May 1985 Kittanning, Armstrong, Pennsylvania, USA",
       "parents": [
         "John McCabe",
         "Alice S Elliott"
@@ -13064,7 +13164,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3594699Z"
+      "captured_at_utc": "2026-11-20T20:12:18.9965963Z"
     },
     {
       "display_name": "Noma Vade Smith",
@@ -13088,13 +13188,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3595604Z"
+      "captured_at_utc": "2026-11-20T20:12:18.9967847Z"
     },
     {
       "display_name": "grandpa",
       "tg_number": "TG879461",
-      "born": "See original notes",
-      "died": "pa)",
+      "born": "1925",
+      "died": "2015 San Diego, CA",
       "parents": [
         "Burke C Maynard",
         "Amelia B Hetdke"
@@ -13112,13 +13212,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3596669Z"
+      "captured_at_utc": "2026-11-20T20:12:18.9969121Z"
     },
     {
       "display_name": "grandma",
       "tg_number": "TG150984",
       "born": "1925",
-      "died": "ma)",
+      "died": "2015 San Diego, CA",
       "parents": [
         "Percy W Shapley",
         "Minnie Schlorff"
@@ -13136,7 +13236,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3597616Z"
+      "captured_at_utc": "2026-11-20T20:12:18.9970174Z"
     },
     {
       "display_name": "John McCabe",
@@ -13160,7 +13260,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3598720Z"
+      "captured_at_utc": "2026-11-20T20:12:18.9972187Z"
     },
     {
       "display_name": "Alice S Elliott",
@@ -13184,12 +13284,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3599913Z"
+      "captured_at_utc": "2026-11-20T20:12:18.9975802Z"
     },
     {
       "display_name": "Archie T Smith",
       "tg_number": "TG713289",
-      "born": "See original notes",
+      "born": "21 Sept., 1894 Greeley, Weld Co. Colorado, USA",
       "died": "8 May 1973 San Diego, San Diego Co. California, USA",
       "parents": [
         "Albert Franklin Smith",
@@ -13208,7 +13308,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3600869Z"
+      "captured_at_utc": "2026-11-20T20:12:18.9977973Z"
     },
     {
       "display_name": "Polly Myrtle Bowman",
@@ -13232,12 +13332,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3601833Z"
+      "captured_at_utc": "2026-11-20T20:12:18.9979804Z"
     },
     {
       "display_name": "Burke C Maynard",
       "tg_number": "TG239670",
-      "born": "See original notes",
+      "born": "11 Jun 1904 North Dakota",
       "died": "05 Dec 1986 Morro Bay, San Luis Obispo, California, USA",
       "parents": [
         "William R Maynard",
@@ -13256,12 +13356,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3602745Z"
+      "captured_at_utc": "2026-11-20T20:12:18.9981715Z"
     },
     {
       "display_name": "Amelia B Hetdke",
       "tg_number": "TG984215",
-      "born": "See original notes",
+      "born": "28 Dec 1904 North Dakota",
       "died": "15 May 1979 Morro Bay, San Luis Obispo, California, USA",
       "parents": [
         "Robert R Hedtke",
@@ -13280,7 +13380,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3603698Z"
+      "captured_at_utc": "2026-11-20T20:12:18.9983602Z"
     },
     {
       "display_name": "Percy W Shapley",
@@ -13304,7 +13404,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3604574Z"
+      "captured_at_utc": "2026-11-20T20:12:18.9985378Z"
     },
     {
       "display_name": "Minnie Schlorff",
@@ -13328,13 +13428,13 @@
       "record_override": null,
       "notes": "Unverified details from GitHub ghtree.json: birth_date: 1 Mar 1905; birth_location: 10920 Mackinaw Avenue, Chicago, Illinois; death_date: 12 Apr 1946; death_location: Minneapolis, Hennepin, Minnesota, United States\r\nUnverified data from captured ghtree snapshot: Born: 1 Mar 1905; Died: 12 Apr 1946; Details: birth_date: 1 Mar 1905; birth_location: 10920 Mackinaw Avenue, Chicago, Illinois; death_date: 12 Apr 1946; death_location: Minneapolis, Hennepin, Minnesota, United States",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3605531Z"
+      "captured_at_utc": "2026-11-20T20:12:18.9989069Z"
     },
     {
       "display_name": "Edward Mccabe",
       "tg_number": "TG307645",
       "born": "1861",
-      "died": "ward)",
+      "died": "1900 Pennsylvania",
       "parents": [
         "James McCabe",
         "Mary"
@@ -13352,12 +13452,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3606385Z"
+      "captured_at_utc": "2026-11-20T20:12:18.9990197Z"
     },
     {
       "display_name": "Sarah McAvoy",
       "tg_number": "TG918273",
-      "born": "See original notes",
+      "born": "13 Apr 1862 Derwent Street, Cockermouth, Cumberland, England",
       "died": "1934 Pennsylvania",
       "parents": [
         "James McAvoy",
@@ -13376,7 +13476,7 @@
       "record_override": null,
       "notes": "",
       "verify": "11/11/2026",
-      "captured_at_utc": "2026-11-20T16:25:00.3607264Z"
+      "captured_at_utc": "2026-11-20T20:12:18.9993226Z"
     },
     {
       "display_name": "James N Elliott",
@@ -13400,7 +13500,7 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: TG/code: TG654890; Born: 12 Oct 1855; Died: 1 Nov 1926; Parents: James Elliott, Margaret Elliott",
       "verify": "11/11/2026",
-      "captured_at_utc": "2026-11-20T16:25:00.3608219Z"
+      "captured_at_utc": "2026-11-20T20:12:18.9996895Z"
     },
     {
       "display_name": "Elizabeth McQuiston",
@@ -13424,7 +13524,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3609106Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0020710Z"
     },
     {
       "display_name": "Albert Franklin Smith",
@@ -13448,7 +13548,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3610022Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0023088Z"
     },
     {
       "display_name": "Rose Ann Prickett",
@@ -13472,12 +13572,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3610892Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0024941Z"
     },
     {
       "display_name": "Thomas S Bowman",
       "tg_number": "TG962430",
-      "born": "See original notes",
+      "born": "Feb 1863 Eminence, Morgan, Indiana, USA",
       "died": "1904 Emience, Morgan, Indiana, USA",
       "parents": [
         "Abel Bowman",
@@ -13497,12 +13597,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3612391Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0027159Z"
     },
     {
       "display_name": "Nancy Jane Lambert",
       "tg_number": "TG348671",
-      "born": "See original notes",
+      "born": "8 Jun 1864 Morgan County, Indiana, USA",
       "died": "5 Nov 946 Jefferson County, Indiana, USA",
       "parents": [
         "Aaron Lorenzo Lambert",
@@ -13522,7 +13622,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3613558Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0029059Z"
     },
     {
       "display_name": "William R Maynard",
@@ -13546,12 +13646,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3614176Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0030121Z"
     },
     {
       "display_name": "Gail Agnes Hillman",
       "tg_number": "TG286753",
-      "born": "See original notes",
+      "born": "21 Sep 1884 Cannon Falls, Goodhue, Minnesota",
       "died": "12 April 1982\u00A0Saint Paul Ramsey County Minnesota",
       "parents": [
         "Fred Ernest Hillman",
@@ -13570,12 +13670,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3615248Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0031959Z"
     },
     {
       "display_name": "Robert R Hedtke",
       "tg_number": "TG903148",
-      "born": "See original notes",
+      "born": "18 Jan 1876 Sibley, Minnesota",
       "died": "13 FEB 1954\u00A0Fresno, California, USA",
       "parents": [
         "August Friedrich Hedtke",
@@ -13594,12 +13694,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3616263Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0033854Z"
     },
     {
       "display_name": "Amelia Kiehlbauch",
       "tg_number": "TG472690",
-      "born": "See original notes",
+      "born": "12 Jan 1880 Tyndall, Bon Homme, South Dakota, United States",
       "died": "15 May 1979 Morro Bay , San Luis Obispo, California, USA",
       "parents": [
         "Josef Kiehlbauch",
@@ -13618,7 +13718,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3617243Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0035754Z"
     },
     {
       "display_name": "William Shapley",
@@ -13645,13 +13745,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: TG/code: TG618235; Born: ABT 1798/9; Died: BET 1861 AND 1864; Parents: Patrick Henry Shapley, Mary Rice\r\nUnverified data from captured ghtree snapshot: Born: 10 APR 1846; Died: 01/01/1800; Details: birth_date: 10 APR 1846; birth_location: Emmett, Calhoun, Michiga; death_date: 01/01/1800; death_location: United States",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3618461Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0037697Z"
     },
     {
       "display_name": "Olive G Stafford",
       "tg_number": "TG759401",
       "born": "1876",
-      "died": ", Iowa, USA",
+      "died": "22 May 1946 Charles City, Floyd, Iowa, USA",
       "parents": [
         "William Mark Stafford",
         "Alice Waite"
@@ -13669,7 +13769,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3619387Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0038690Z"
     },
     {
       "display_name": "William John Ludwig Sclorf",
@@ -13690,12 +13790,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3636428Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0040475Z"
     },
     {
       "display_name": "Mary Johannsen",
       "tg_number": "TG324786",
-      "born": "See original notes",
+      "born": "28 Nov 1868 Tondern, Schleswig-Holstein, Deutschland",
       "died": "1951 Shawano County, Wisconsin, USA",
       "parents": [
         "Johannsen",
@@ -13715,12 +13815,12 @@
       "record_override": null,
       "notes": "Unverified details from GitHub ghtree.json: birth_date: 28 Nov 1868; birth_location: Tondern, Schleswig-Holstein, Deutschland; death_date: 01/01/1951; death_location: Shawano County, Wisconsin, United States\r\nUnverified data from captured ghtree snapshot: Born: 28 Nov 1868; Died: 01/01/1951; Details: birth_date: 28 Nov 1868; birth_location: Tondern, Schleswig-Holstein, Deutschland; death_date: 01/01/1951; death_location: Shawano County, Wisconsin, United States",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3637495Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0042351Z"
     },
     {
       "display_name": "James McCabe",
       "tg_number": "TG654147",
-      "born": "See original notes",
+      "born": "About 1840 Ireland",
       "died": "1951 Shawano County, Wisconsin, USA",
       "parents": [],
       "spouse": [],
@@ -13736,12 +13836,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3638419Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0044321Z"
     },
     {
       "display_name": "Mary",
       "tg_number": "TG812186",
-      "born": "See original notes",
+      "born": "Abt 1844 Ireland",
       "died": "None at this time",
       "parents": [],
       "spouse": [],
@@ -13757,12 +13857,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3639311Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0046120Z"
     },
     {
       "display_name": "James McAvoy",
       "tg_number": "TG891052",
-      "born": "See original notes",
+      "born": "17 Mar 1833 Ireland",
       "died": "None at this time",
       "parents": [
         "Patrick McAvoy",
@@ -13781,12 +13881,12 @@
       "record_override": null,
       "notes": "",
       "verify": "11/11/2026",
-      "captured_at_utc": "2026-11-20T16:25:00.3640198Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0047948Z"
     },
     {
       "display_name": "Rosamund Sloan",
       "tg_number": "TG540918",
-      "born": "See original notes",
+      "born": "1838 Ireland",
       "died": "10 Nov 1912\u00A0Scott, Allegheny, Pennsylvania, USA",
       "parents": [
         "John Sloan",
@@ -13805,7 +13905,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3641094Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0049699Z"
     },
     {
       "display_name": "James Elliott",
@@ -13829,13 +13929,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: TG/code: TG673245; Born: Apr 1817; Died: 1906; Parents: John Elliott, Margaret Scott",
       "verify": "11/11/2026",
-      "captured_at_utc": "2026-11-20T16:25:00.3641951Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0051374Z"
     },
     {
       "display_name": "John Elliott",
       "tg_number": "TG749502",
-      "born": "See original notes",
-      "died": "in the ledgen say that i need to investigate this person cause the person is in the family tree but i cannot figure out where - AI might be able to investigate this person (if you can can you fix the record)",
+      "born": "About 1836",
+      "died": "Unknown",
       "parents": [],
       "spouse": [],
       "other_parents": [
@@ -13850,12 +13950,12 @@
       "record_override": null,
       "notes": "",
       "verify": "11/11/2026",
-      "captured_at_utc": "2026-11-20T16:25:00.3642828Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0052005Z"
     },
     {
       "display_name": "Margaret Jane Boudin",
       "tg_number": "TG182976",
-      "born": "See original notes",
+      "born": "Oct 1824 Venango Co, PA",
       "died": "19 Nov 1903\u00A0Somerset, Pennsylvania, United States",
       "parents": [
         "Johann Jacob Friedrich Huber",
@@ -13874,7 +13974,7 @@
       "record_override": null,
       "notes": "",
       "verify": "11/11/2026",
-      "captured_at_utc": "2026-11-20T16:25:00.3643736Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0053921Z"
     },
     {
       "display_name": "Charles McQuiston",
@@ -13898,12 +13998,12 @@
       "record_override": null,
       "notes": "",
       "verify": "11/11/2026",
-      "captured_at_utc": "2026-11-20T16:25:00.3690194Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0055747Z"
     },
     {
       "display_name": "Mary Thorpe",
       "tg_number": "TG295740",
-      "born": "See original notes",
+      "born": "27 January 1863 Pennsylvania",
       "died": "30 May 1944 New Castle, Lawrence, Pennsylvania, USA",
       "parents": [
         "William Thorpe",
@@ -13922,7 +14022,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3691710Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0057652Z"
     },
     {
       "display_name": "John Isaac Smith",
@@ -13946,7 +14046,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3692521Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0058925Z"
     },
     {
       "display_name": "Ruanna Hamilton",
@@ -13970,7 +14070,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3693803Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0060713Z"
     },
     {
       "display_name": "Charles Prickett",
@@ -13994,13 +14094,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3695057Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0062419Z"
     },
     {
       "display_name": "Adaline A Holderman",
       "tg_number": "TG356814",
-      "born": "See original notes",
-      "died": "aline)",
+      "born": "24 Apr 1835 Marion County, Ohio, USA",
+      "died": "28 Sep 1918 Yuma County, Colorado, USA",
       "parents": [
         "Jacob Holderman Sr",
         "Mercy Caroline Loveland"
@@ -14018,7 +14118,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3845625Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0064405Z"
     },
     {
       "display_name": "Abel Bowman",
@@ -14042,7 +14142,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3847021Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0066348Z"
     },
     {
       "display_name": "Mary Martha Shumaker",
@@ -14066,12 +14166,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3847983Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0068140Z"
     },
     {
       "display_name": "Aaron Lorenzo Lambert",
       "tg_number": "TG684510",
-      "born": "See original notes",
+      "born": "13 Oct 1830 ,Randolph, North Carolina, United States",
       "died": "27 April 1915 Hall, Morgan, Indiana, USA",
       "parents": [
         "Henry Ira Lambert",
@@ -14090,12 +14190,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3848884Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0070110Z"
     },
     {
       "display_name": "Tabitha Ann Brown",
       "tg_number": "TG370924",
-      "born": "See original notes",
+      "born": "10 Aug 1838 Hall, Morgan, Indiana, United States",
       "died": "27 Apr 1915 Hall Morgan, Indiana, USA",
       "parents": [
         "John W Brown",
@@ -14114,12 +14214,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3849783Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0071974Z"
     },
     {
       "display_name": "George Maynard",
       "tg_number": "TG859743",
-      "born": "See original notes",
+      "born": "27 Aug 1852 Prestonsburg, Floyd Co, Kentucky, USA",
       "died": "2 May 1932 Minot, Ward, North Dakota, USA",
       "parents": [
         "William Maynard",
@@ -14138,12 +14238,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3850693Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0073840Z"
     },
     {
       "display_name": "Margaret Rose Sansom",
       "tg_number": "TG502168",
-      "born": "See original notes",
+      "born": "11 FEB 1859 Logan Co, KY (Wynne Co, West Virginia)",
       "died": "28 dec 1928 rosehill, Covington, alabama, USA",
       "parents": [
         "Riley Sansom",
@@ -14162,7 +14262,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3851575Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0075745Z"
     },
     {
       "display_name": "Fred Ernest Hillman",
@@ -14188,7 +14288,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3852214Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0077062Z"
     },
     {
       "display_name": "Agnes Maria Platt",
@@ -14212,12 +14312,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3853089Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0078884Z"
     },
     {
       "display_name": "August Friedrich Hedtke",
       "tg_number": "TG923450",
-      "born": "See original notes",
+      "born": "23 August 1847",
       "died": "1847 Paleschken, Kreis Berent, Regierungsbezirk Danzig, West Prussia",
       "parents": [
         "Johann E Hedtke",
@@ -14238,12 +14338,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3853979Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0080910Z"
     },
     {
       "display_name": "Amelia Carolina Luedtke",
       "tg_number": "TG610982",
-      "born": "See original notes",
+      "born": "1850",
       "died": "24 April 1925, Henderson, Sibley County, Minnesota, USA",
       "parents": [],
       "spouse": [
@@ -14261,12 +14361,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3854876Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0083015Z"
     },
     {
       "display_name": "Josef Kiehlbauch",
       "tg_number": "TG274361",
-      "born": "See original notes",
+      "born": "1 Jan 1850 Neuberg, Russia",
       "died": "14 Sep 1908 Chicago, Cook, Inninois, USA",
       "parents": [
         "Joseph Sr Kiehlbauch",
@@ -14285,13 +14385,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3855784Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0087076Z"
     },
     {
       "display_name": "Barbara Beck",
       "tg_number": "TG835097",
       "born": "1850",
-      "died": "all, Bon Homme, South Dakota",
+      "died": "15 July 1923 Tyndall, Bon Homme, South Dakota",
       "parents": [
         "Constantin Beck",
         "Barbara Maier/Beck"
@@ -14309,13 +14409,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3856652Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0088749Z"
     },
     {
       "display_name": "Patrick Henry Shapley",
       "tg_number": "TG491628",
       "born": "1846",
-      "died": "date at this time",
+      "died": "Unknown",
       "parents": [
         "William Shapley",
         "Clarissa Gridley"
@@ -14333,7 +14433,7 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: TG/code: TG491628; Born: 10 APR 1846; Parents: William Shapley, Clarissa Gridley",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3857533Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0089781Z"
     },
     {
       "display_name": "Mary Rice",
@@ -14357,7 +14457,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3858399Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0091526Z"
     },
     {
       "display_name": "William Mark Stafford",
@@ -14381,7 +14481,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3859248Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0093295Z"
     },
     {
       "display_name": "Alice Waite",
@@ -14405,12 +14505,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3860125Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0095047Z"
     },
     {
       "display_name": "Johannsen",
       "tg_number": "TG323932",
-      "born": "See original notes",
+      "born": "25 September 1833",
       "died": "26 March 1919",
       "parents": [],
       "spouse": [],
@@ -14427,12 +14527,12 @@
       "record_override": null,
       "notes": "Unverified details from GitHub ghtree.json: birth_date: 01/01/1833; birth_location: Germany; death_date: 26 March 1919; death_location: Germany\r\nUnverified data from captured ghtree snapshot: Born: 01/01/1833; Died: 26 March 1919; Details: birth_date: 01/01/1833; birth_location: Germany; death_date: 26 March 1919; death_location: Germany",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3861019Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0096920Z"
     },
     {
       "display_name": "Elena M Johannsen",
       "tg_number": "TG654173",
-      "born": "See original notes",
+      "born": "24 June 1836",
       "died": "3 Jun 1920",
       "parents": [
         "Lorenz Hinrichsen",
@@ -14452,13 +14552,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3862083Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0098903Z"
     },
     {
       "display_name": "Patrick McAvoy",
       "tg_number": "TG151970",
-      "born": "See original notes",
-      "died": "See original notes",
+      "born": "abt 1797 Ireland",
+      "died": "Unknown",
       "parents": [],
       "spouse": [],
       "other_parents": [
@@ -14473,13 +14573,13 @@
       "record_override": null,
       "notes": "",
       "verify": "11/11/2026",
-      "captured_at_utc": "2026-11-20T16:25:00.3863097Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0099991Z"
     },
     {
       "display_name": "Mary Evett",
       "tg_number": "TG932996",
-      "born": "See original notes",
-      "died": "See original notes",
+      "born": "abt 1797 Newry, Ireland",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [
@@ -14494,12 +14594,12 @@
       "record_override": null,
       "notes": "",
       "verify": "11/11/2026",
-      "captured_at_utc": "2026-11-20T16:25:00.3863948Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0101935Z"
     },
     {
       "display_name": "John Sloan",
       "tg_number": "TG857477",
-      "born": "See original notes",
+      "born": "May 1820 County Down, Ireland",
       "died": "1 Aug 1900 Washington Township, Cambria County, Pennsylvania, USA",
       "parents": [],
       "spouse": [],
@@ -14515,12 +14615,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3864794Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0103825Z"
     },
     {
       "display_name": "Ann McGowan",
       "tg_number": "TG724442",
-      "born": "See original notes",
+      "born": "Abt. 1822 County Down, Ireland",
       "died": "Bef. 1900",
       "parents": [],
       "spouse": [],
@@ -14536,12 +14636,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3865624Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0105806Z"
     },
     {
       "display_name": "Margaret Scott",
       "tg_number": "TG771250",
-      "born": "See original notes",
+      "born": "10 Feb 1793 Mercer, Franklin Co., Pennsylvania, United States",
       "died": "1 April 1968 Butler, Butler Co., Pennsylvania, USA",
       "parents": [],
       "spouse": [],
@@ -14557,12 +14657,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3866512Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0107758Z"
     },
     {
       "display_name": "Johann Jacob Friedrich Huber",
       "tg_number": "TG895038",
-      "born": "See original notes",
+      "born": "11 Jan 1804 Attlisberg, Waldshut, Baden-W\u00FCrttemberg, Germany",
       "died": "7 May 1877\u00A0Attlisberg, Waldshut, Baden-W\u00FCrttemberg, Germany",
       "parents": [],
       "spouse": [],
@@ -14578,12 +14678,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3867411Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0174526Z"
     },
     {
       "display_name": "Frederika Regkukel",
       "tg_number": "TG178840",
-      "born": "See original notes",
+      "born": "1800 Attlisberg, Waldshut, Baden-Wuerttemberg, Germany",
       "died": "erika)",
       "parents": [],
       "spouse": [],
@@ -14599,7 +14699,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3868311Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0176978Z"
     },
     {
       "display_name": "Marshall McQuiston",
@@ -14620,7 +14720,7 @@
       "record_override": null,
       "notes": "",
       "verify": "11/11/2026",
-      "captured_at_utc": "2026-11-20T16:25:00.3869168Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0178780Z"
     },
     {
       "display_name": "Rebecca Grannis",
@@ -14641,12 +14741,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3870063Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0180576Z"
     },
     {
       "display_name": "William Thorpe",
       "tg_number": "TG594126",
-      "born": "See original notes",
+      "born": "abt 1826 New Jersey",
       "died": "Abt 1893\u00A0Pennsylvania",
       "parents": [],
       "spouse": [],
@@ -14662,12 +14762,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3870930Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0182427Z"
     },
     {
       "display_name": "Mary Jane Sumner",
       "tg_number": "TG333041",
-      "born": "See original notes",
+      "born": "1839 Pennsylvania",
       "died": "before 1880\u00A0Pennsylvania",
       "parents": [],
       "spouse": [],
@@ -14683,12 +14783,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3871769Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0184367Z"
     },
     {
       "display_name": "William Smith",
       "tg_number": "TG257997",
-      "born": "See original notes",
+      "born": "1790-12-11 Metal Township, Franklin County, Pennsylvania",
       "died": "1857-04-25\u00A0Tuscarawas County, Ohio",
       "parents": [],
       "spouse": [],
@@ -14704,12 +14804,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3872585Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0187265Z"
     },
     {
       "display_name": "Lucy Ann Kreidler",
       "tg_number": "TG863497",
-      "born": "See original notes",
+      "born": "15 Feb 1795 Maryland, United States",
       "died": "1890\u00A0Mattoon, Coles, Illinois, United States",
       "parents": [],
       "spouse": [],
@@ -14725,7 +14825,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3873446Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0189180Z"
     },
     {
       "display_name": "Thomas Cleophas Hamilton",
@@ -14746,12 +14846,12 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: TG/code: TG407091; Born: 1 Feb 1784; Died: 23 Feb 1872",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3874293Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0190902Z"
     },
     {
       "display_name": "Sarah Elizabeth Marlow",
       "tg_number": "TG122353",
-      "born": "See original notes",
+      "born": "Feb 1799 , Prince George\u0027s, Maryland, USA",
       "died": "07 Sep 1838 Gnadenhutten, Tuscarawas, Ohio, USA",
       "parents": [],
       "spouse": [],
@@ -14767,12 +14867,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3875157Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0192798Z"
     },
     {
       "display_name": "James Prickett",
       "tg_number": "TG124971",
-      "born": "See original notes",
+      "born": "ABT 1795 Champaign County, Illinois",
       "died": "14 Nov 1843 Kendall, Illinois USA",
       "parents": [],
       "spouse": [],
@@ -14789,12 +14889,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3876103Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0194686Z"
     },
     {
       "display_name": "Rebecca Wisham",
       "tg_number": "TG408693",
-      "born": "See original notes",
+      "born": "25 Aug 1799 Gloucester County, New Jersey, USA",
       "died": "07 Sep 1844\u00A0Newark, Kendall County, Illinois,USA",
       "parents": [],
       "spouse": [],
@@ -14811,12 +14911,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3904813Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0196494Z"
     },
     {
       "display_name": "Jacob Holderman Sr",
       "tg_number": "TG847654",
-      "born": "See original notes",
+      "born": "1808",
       "died": "1864",
       "parents": [],
       "spouse": [],
@@ -14832,12 +14932,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3905830Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0198372Z"
     },
     {
       "display_name": "Mercy Caroline Loveland",
       "tg_number": "TG663974",
-      "born": "See original notes",
+      "born": "08 Oct 1811 Delaware, Ohio, United States",
       "died": "19 May 1886 Cottage Grove, Lane, Oregon, USA",
       "parents": [],
       "spouse": [],
@@ -14853,7 +14953,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3906717Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0200170Z"
     },
     {
       "display_name": "George W Bowman Jr",
@@ -14874,12 +14974,12 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: TG/code: TG587699; Born: Oct 1787; Died: 5 Aug 1874",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3907587Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0201907Z"
     },
     {
       "display_name": "Mary Catherine Eisenhower",
       "tg_number": "TG296993",
-      "born": "See original notes",
+      "born": "13 Feb 1798 Lincoln, North Carolina, United States",
       "died": "1 Sep 1865\u00A0Morgan County, Indiana, USA",
       "parents": [],
       "spouse": [],
@@ -14895,7 +14995,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3908431Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0204513Z"
     },
     {
       "display_name": "Thomas J Shoemake",
@@ -14916,12 +15016,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3909307Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0206384Z"
     },
     {
       "display_name": "Jemima Blunk",
       "tg_number": "TG394660",
-      "born": "See original notes",
+      "born": "Nov 1802 Harrison, Indiana, USA",
       "died": "1882\u00A0Adams, Morgan County, Indiana, USA",
       "parents": [],
       "spouse": [],
@@ -14937,12 +15037,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3910152Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0208146Z"
     },
     {
       "display_name": "Henry Ira Lambert",
       "tg_number": "TG780558",
-      "born": "See original notes",
+      "born": "24 MAY 1796 North Carolina, United States",
       "died": "1868 Hendricks County, Indiana, USA",
       "parents": [],
       "spouse": [],
@@ -14958,12 +15058,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3911046Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0210017Z"
     },
     {
       "display_name": "Sarah \u0027Sally\u0027 M Craven",
       "tg_number": "TG866463",
-      "born": "See original notes",
+      "born": "1809 Randolph, North Carolina, United States",
       "died": "iana, USA",
       "parents": [],
       "spouse": [],
@@ -14979,12 +15079,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3914224Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0211827Z"
     },
     {
       "display_name": "John W Brown",
       "tg_number": "TG718808",
-      "born": "See original notes",
+      "born": "15 Oct 1817 Kentucky, USA",
       "died": "27 Feb 1903\u00A0Morgan, Indiana, USA",
       "parents": [],
       "spouse": [],
@@ -15000,12 +15100,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3915259Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0213606Z"
     },
     {
       "display_name": "Nancy Jan Wilhite",
       "tg_number": "TG999320",
-      "born": "See original notes",
+      "born": "Abt. 1819 Kentucky, USA",
       "died": "11 Apr 1890\u00A0Morgan, Indiana, USA",
       "parents": [],
       "spouse": [],
@@ -15021,12 +15121,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3916113Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0215379Z"
     },
     {
       "display_name": "William Maynard",
       "tg_number": "TG564843",
-      "born": "See original notes",
+      "born": "18 May 1830 Pike County, Kentucky, United States of America",
       "died": "25 March 1908\u00A0Pierce County, Washington, United States of America",
       "parents": [],
       "spouse": [],
@@ -15042,12 +15142,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3916968Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0217150Z"
     },
     {
       "display_name": "Sarah Parsons",
       "tg_number": "TG500791",
-      "born": "See original notes",
+      "born": "9 Aug 1821 Kentucky",
       "died": "14 Mar 1891 Bertha, Todd County, Minnesota, USA",
       "parents": [],
       "spouse": [],
@@ -15063,12 +15163,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3917836Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0218961Z"
     },
     {
       "display_name": "Riley Sansom",
       "tg_number": "TG563953",
-      "born": "See original notes",
+      "born": "10 Feb 1831 pike county kentucky",
       "died": "6 April 1905 Riverside, Snohomish, Washington",
       "parents": [],
       "spouse": [],
@@ -15084,12 +15184,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3918706Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0220810Z"
     },
     {
       "display_name": "Sarah Sally Kline",
       "tg_number": "TG208743",
-      "born": "See original notes",
+      "born": "20 Jul 1836 Glen Alum , Logan, Virginia/West Virginia",
       "died": "6 September 1928\u00A0Snohomish, Snohomish, Washington, United States",
       "parents": [],
       "spouse": [],
@@ -15105,12 +15205,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3919570Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0222588Z"
     },
     {
       "display_name": "Levi Colburn Hillman",
       "tg_number": "TG415161",
-      "born": "See original notes",
+      "born": "25 Jan 1822 Conway, Franklin, Massachusetts, USA",
       "died": "11 Mar 1861 Randolph, Dakota, Minnesota, USA",
       "parents": [],
       "spouse": [],
@@ -15126,12 +15226,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3921474Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0226254Z"
     },
     {
       "display_name": "Mary Marinda Shelly",
       "tg_number": "TG759722",
-      "born": "See original notes",
+      "born": "1830 Connecticut",
       "died": "olph, Dakota County, MN",
       "parents": [],
       "spouse": [],
@@ -15147,12 +15247,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3922377Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0228303Z"
     },
     {
       "display_name": "David C Platt",
       "tg_number": "TG158342",
-      "born": "See original notes",
+      "born": "16 May 1823 Berne, Clinton, New York, United States",
       "died": "avid)",
       "parents": [],
       "spouse": [],
@@ -15168,7 +15268,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3923250Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0230157Z"
     },
     {
       "display_name": "Miranda McLane",
@@ -15189,12 +15289,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3924094Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0231868Z"
     },
     {
       "display_name": "Johann E Hedtke",
       "tg_number": "TG842378",
-      "born": "See original notes",
+      "born": "5 Dec 1819 West Prussia",
       "died": "28 Aug 1894 Chaska, Carver, Minnesota, USA",
       "parents": [],
       "spouse": [],
@@ -15210,12 +15310,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3924970Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0233702Z"
     },
     {
       "display_name": "Florentine Henriette Florence Hedtke",
       "tg_number": "TG413360",
-      "born": "See original notes",
+      "born": "31 Jul 1828 Neu or Alt Paleschken, Berent, Danzig, West Prussia",
       "died": "18 Feb 1901\u00A0Chaska, Carver, Minnesota, USA",
       "parents": [],
       "spouse": [],
@@ -15231,12 +15331,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3925792Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0235460Z"
     },
     {
       "display_name": "Joseph Sr Kiehlbauch",
       "tg_number": "TG453802",
-      "born": "See original notes",
+      "born": "22 Jan 1826 Neuberg, Cherson Prov, New Odessa, Russia",
       "died": "29 May 1902\u00A0Tyndall, Bon Homme, South Dakota, USA",
       "parents": [],
       "spouse": [],
@@ -15252,12 +15352,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3926631Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0237183Z"
     },
     {
       "display_name": "Johanna Knoepfle",
       "tg_number": "TG171824",
-      "born": "See original notes",
+      "born": "25 Jul 1824 Alexanderhilf, Grossliebental District, Odessa, Russia",
       "died": "21 Apr 1910\u00A0Medina, Stutsman Co., North Dakota",
       "parents": [],
       "spouse": [],
@@ -15273,12 +15373,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3927480Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0238941Z"
     },
     {
       "display_name": "Constantin Beck",
       "tg_number": "TG268612",
-      "born": "See original notes",
+      "born": "16 May 1812 Wuerttemberg, Germany",
       "died": "04 Aug 1857\u00A0Luftsdorf, Odessa",
       "parents": [],
       "spouse": [],
@@ -15294,7 +15394,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3928346Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0240796Z"
     },
     {
       "display_name": "Barbara Maier/Beck",
@@ -15315,7 +15415,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3929185Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0242499Z"
     },
     {
       "display_name": "Clarissa Gridley",
@@ -15336,7 +15436,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3934419Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0244219Z"
     },
     {
       "display_name": "Ica Foster Rice",
@@ -15357,7 +15457,7 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: TG/code: TG893959; Born: 1805; Died: 01 Jan 1859",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3936850Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0246946Z"
     },
     {
       "display_name": "Kezia Bair",
@@ -15378,12 +15478,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3937812Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0248793Z"
     },
     {
       "display_name": "Joseph W Stafford",
       "tg_number": "TG217558",
-      "born": "See original notes",
+      "born": "1804 New York",
       "died": "Death is not recorded",
       "parents": [],
       "spouse": [],
@@ -15399,12 +15499,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3938746Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0250665Z"
     },
     {
       "display_name": "Hulda Sylvah",
       "tg_number": "TG406771",
-      "born": "See original notes",
+      "born": "1811 Pennsylvania, United States",
       "died": "1862\u00A0Wisconsin",
       "parents": [],
       "spouse": [],
@@ -15420,7 +15520,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3939926Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0252406Z"
     },
     {
       "display_name": "Barton J Waite",
@@ -15441,7 +15541,7 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: TG/code: TG740772; Born: 1792; Died: 1862/1870",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3941337Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0254080Z"
     },
     {
       "display_name": "Susannah Clark Bacon",
@@ -15462,12 +15562,12 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: TG/code: TG733873; Born: 20 August 1790; Died: December 1870",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3942277Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0255819Z"
     },
     {
       "display_name": "Lorenz Hinrichsen",
       "tg_number": "TG702543",
-      "born": "See original notes",
+      "born": "29 July 1804",
       "died": "18 June 1854",
       "parents": [],
       "spouse": [],
@@ -15483,12 +15583,12 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3943163Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0258656Z"
     },
     {
       "display_name": "Sophia Margaretha Hinrichsen",
       "tg_number": "TG404787",
-      "born": "See original notes",
+      "born": "25 December 1809",
       "died": "17 July 1866",
       "parents": [],
       "spouse": [],
@@ -15504,7 +15604,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3944102Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0260404Z"
     },
     {
       "display_name": "Mary Richards Marlow",
@@ -15524,13 +15624,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3944682Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0261713Z"
     },
     {
       "display_name": "Leonard Marlow Sr",
       "tg_number": "TG204761",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [
         "Mary Richards Marlow"
       ],
@@ -15543,13 +15643,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: TG/code: TG204761",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3945583Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0275190Z"
     },
     {
       "display_name": "Samuel Marlow Jr",
       "tg_number": "TG204221",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [
         "Mary Richards Marlow"
       ],
@@ -15562,7 +15662,7 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: TG/code: TG204221",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3946425Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0277155Z"
     },
     {
       "display_name": "Raymon Vester Bowman",
@@ -15585,13 +15685,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3947003Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0278435Z"
     },
     {
       "display_name": "Beulah Berniece Bowman Kirk",
       "tg_number": "TG207145",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [
         "Raymon Vester Bowman"
       ],
@@ -15604,13 +15704,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3948284Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0280159Z"
     },
     {
       "display_name": "James Thomas \u0022Tuffy\u0022 Bowman Sr",
       "tg_number": "TG200793",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [
         "Raymon Vester Bowman"
       ],
@@ -15623,7 +15723,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3949097Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0281899Z"
     },
     {
       "display_name": "Jane Ellen Prickett",
@@ -15643,13 +15743,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 1835; Died: 1852 (aged 16\u0026ndash;17)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3949563Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0286023Z"
     },
     {
       "display_name": "F. Howard Hillman",
       "tg_number": "TG202675",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [
         "Fred Ernest Hillman"
       ],
@@ -15662,7 +15762,7 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 1881; Died: 1963 (aged 81\u201382)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3950409Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0288069Z"
     },
     {
       "display_name": "Clare Levi Hillman",
@@ -15681,7 +15781,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3951597Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0289886Z"
     },
     {
       "display_name": "Joseph Kiehlbauch",
@@ -15703,7 +15803,7 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3952289Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0407633Z"
     },
     {
       "display_name": "Johanna Kiehlbauch",
@@ -15722,13 +15822,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: TG/code: TG204672",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3953198Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0409794Z"
     },
     {
       "display_name": "Johanna Kiehlbauch Setzer",
       "tg_number": "TG206921",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [
         "Joseph Kiehlbauch"
       ],
@@ -15741,7 +15841,7 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: TG/code: TG206921",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3954030Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0411576Z"
     },
     {
       "display_name": "Louisa Kiehlbauch",
@@ -15760,7 +15860,7 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: TG/code: TG200915",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3954840Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0413319Z"
     },
     {
       "display_name": "John Rossow",
@@ -15781,13 +15881,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3955527Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0415359Z"
     },
     {
       "display_name": "Louise Rossow Deutscher",
       "tg_number": "TG204295",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [
         "John Rossow"
       ],
@@ -15800,13 +15900,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: TG/code: TG204295",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3956398Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0417431Z"
     },
     {
       "display_name": "Charles Rossow",
       "tg_number": "TG201598",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [
         "John Rossow"
       ],
@@ -15819,13 +15919,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: TG/code: TG201598",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3957223Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0419277Z"
     },
     {
       "display_name": "Minnie Sophia Rossow Schroeder",
       "tg_number": "TG208990",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [
         "John Rossow"
       ],
@@ -15838,13 +15938,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: TG/code: TG208990",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3958024Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0421011Z"
     },
     {
       "display_name": "Abram Holderman",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -15855,13 +15955,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 8 Feb 1781; Died: 8 May 1861; Parents: Jacob Holderman, Madalena Holderman",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3963631Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0422906Z"
     },
     {
       "display_name": "Adeline Amanda Holderman Prickett",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -15872,13 +15972,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3964568Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0424760Z"
     },
     {
       "display_name": "Agnes Loretta Pendergast Hillman",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -15889,13 +15989,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3965426Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0426441Z"
     },
     {
       "display_name": "Agnes Maria Platt Hillman",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -15906,13 +16006,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3966252Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0428125Z"
     },
     {
       "display_name": "Alpha M. Bryant Bailey",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -15923,13 +16023,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3967072Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0429824Z"
     },
     {
       "display_name": "Anna Casey Cushman Emerson",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -15940,13 +16040,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3967894Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0431522Z"
     },
     {
       "display_name": "Anson Fredrick Perry",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -15957,13 +16057,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3968728Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0433291Z"
     },
     {
       "display_name": "Arno Erwin Schmelter",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -15974,13 +16074,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3969552Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0435228Z"
     },
     {
       "display_name": "Benjamin Hill Clawson",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -15991,13 +16091,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3970376Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0437008Z"
     },
     {
       "display_name": "Caroline A Morris Boyer",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16008,13 +16108,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.3971204Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0438806Z"
     },
     {
       "display_name": "Carson Shapley",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16025,13 +16125,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 1 Sep 1868; Died: 1950 (aged 81\u201382)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4005268Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0441118Z"
     },
     {
       "display_name": "Charles Henry Holderman",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16042,13 +16142,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4006264Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0443409Z"
     },
     {
       "display_name": "Charles McQuistion",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16059,13 +16159,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: TG/code: TG972783; Born: 23 Nov 1813; Died: 22 Dec 1872",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4007114Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0445218Z"
     },
     {
       "display_name": "Charles Shapley",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16076,13 +16176,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4007947Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0447010Z"
     },
     {
       "display_name": "Charlotte O\u0027Neal Holderman",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16093,13 +16193,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4008745Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0448727Z"
     },
     {
       "display_name": "Clyde Prickett",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16110,13 +16210,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4009551Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0450452Z"
     },
     {
       "display_name": "Dyson Miller",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16127,13 +16227,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 23 Dec 1829; Died: 4 Jan 1917 (aged 87)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4010345Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0452207Z"
     },
     {
       "display_name": "Edith Mae Boyer Stocks",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16144,13 +16244,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4011123Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0454735Z"
     },
     {
       "display_name": "Edith Marie Perry Gabel",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16161,13 +16261,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4011893Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0456718Z"
     },
     {
       "display_name": "Eleanor Emerson Davis",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16178,13 +16278,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4012707Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0458471Z"
     },
     {
       "display_name": "Eleanor Gail Nordstrom Kennington",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16195,13 +16295,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 28 May 1910; Died: 26 Feb 1996 (aged 85)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4017229Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0460209Z"
     },
     {
       "display_name": "Elijah Prickett",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16212,13 +16312,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4018085Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0462018Z"
     },
     {
       "display_name": "Elizabeth Heyhoe Coke King Holderman",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16229,13 +16329,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4018885Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0463903Z"
     },
     {
       "display_name": "Ella Marie Grounds Bowman",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16246,13 +16346,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4019686Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0465673Z"
     },
     {
       "display_name": "Emily Hensel Ryan",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16263,13 +16363,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4020520Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0468613Z"
     },
     {
       "display_name": "Ernest Dennis Perry",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16280,13 +16380,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4021519Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0470470Z"
     },
     {
       "display_name": "Ernest Robert Schlorff",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16297,13 +16397,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4022338Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0472159Z"
     },
     {
       "display_name": "Ervin F Schmelter",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16314,13 +16414,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4023168Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0473937Z"
     },
     {
       "display_name": "Ethel E. Maynard",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16331,13 +16431,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 1912; Died: 2010 (aged 97\u0026ndash;98)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4023997Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0475692Z"
     },
     {
       "display_name": "Everett Milton Bailey",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16348,13 +16448,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4024813Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0477449Z"
     },
     {
       "display_name": "Frank A. Schlorff",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16365,13 +16465,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 15 Sep 1908; Died: 11 May 2002 (aged 93)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4025661Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0479245Z"
     },
     {
       "display_name": "Frank A. Schlorff VVeteran",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16382,13 +16482,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 15 Sep 1908; Died: 11 May 2002 (aged 93)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4026487Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0480970Z"
     },
     {
       "display_name": "Frank Earl \u201CTub\u201D Bailey",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16399,13 +16499,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 19 Apr 1884; Died: 26 Mar 1961 (aged 76)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4027319Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0482728Z"
     },
     {
       "display_name": "Gael Agnes Hillman Welsh",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16416,13 +16516,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 21 Sep 1884; Died: 12 Apr 1982 (aged 97)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4028121Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0489754Z"
     },
     {
       "display_name": "Gael Marguerite Maynard Biederman",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16433,13 +16533,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4028914Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0492035Z"
     },
     {
       "display_name": "George Clarence Bryant",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16450,13 +16550,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 17 Apr 1880; Died: 29 Jan 1948 (aged 67)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4029730Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0493764Z"
     },
     {
       "display_name": "George M Prickett",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16467,13 +16567,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4030573Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0495508Z"
     },
     {
       "display_name": "George T Bowman",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16484,13 +16584,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4031418Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0497246Z"
     },
     {
       "display_name": "Gertrude E. \u201CGertie\u201D Bryant Bailey",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16501,13 +16601,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 19 Nov 1882; Died: 23 Oct 1952 (aged 69)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4032225Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0498952Z"
     },
     {
       "display_name": "Gilderoy Holderman",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16518,13 +16618,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4033040Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0500709Z"
     },
     {
       "display_name": "Hannah M. Schlorff Hensel",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16535,13 +16635,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 1903; Died: Aug 1984 (aged 80\u201381)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4033876Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0502418Z"
     },
     {
       "display_name": "Harriet Holderman Miller",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16552,13 +16652,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4034686Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0504211Z"
     },
     {
       "display_name": "Henry Clark Shapley",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16569,13 +16669,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4035497Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0506023Z"
     },
     {
       "display_name": "Henry Francis \u0022Francis\u0022 Bryant",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16586,13 +16686,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4036287Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0507803Z"
     },
     {
       "display_name": "Hortense Hull Emerson",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16603,13 +16703,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4037114Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0509622Z"
     },
     {
       "display_name": "Irene Sophie Schmelter Zaitz",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16620,13 +16720,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4037949Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0511426Z"
     },
     {
       "display_name": "Isaac Newton Ross",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16637,13 +16737,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 4 Apr 1812; Died: 21 May 1889 (aged 77)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4038794Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0513356Z"
     },
     {
       "display_name": "Jacine Beatrice Bryant Emerson",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16654,13 +16754,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 26 Mar 1909; Died: 3 Oct 1981 (aged 72)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4039588Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0515306Z"
     },
     {
       "display_name": "Jacine Beatrice Bryant Emerson [Find a Grave 63103033]",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16671,13 +16771,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 26 Mar 1909; Died: 3 Oct 1981 (aged 72)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4040376Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0517258Z"
     },
     {
       "display_name": "Jane Ellen Prickett Miller",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16688,13 +16788,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4041319Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0519493Z"
     },
     {
       "display_name": "Jason Lorenza Bryant",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16705,13 +16805,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 15 Jul 1880; Died: 25 Dec 1947 (aged 67)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4042174Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0521442Z"
     },
     {
       "display_name": "Jeanette Siebrandt Schlorff",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16722,13 +16822,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4042983Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0523373Z"
     },
     {
       "display_name": "Joel R. Prickett",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16739,13 +16839,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4043805Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0525432Z"
     },
     {
       "display_name": "John Schlorff",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16756,13 +16856,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4047316Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0527493Z"
     },
     {
       "display_name": "Leland Josiah Andrews",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16773,13 +16873,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4048118Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0529387Z"
     },
     {
       "display_name": "Leland Vaughn Shapley",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16790,13 +16890,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4048887Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0531392Z"
     },
     {
       "display_name": "Louise Schmelter Schlorff",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16807,13 +16907,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 8 Feb 1912; Died: 10 Jul 2011 (aged 99)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4049655Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0533387Z"
     },
     {
       "display_name": "Lura Gladys Boyer Perry",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16824,13 +16924,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 1888; Died: 7 Aug 1963 (aged 74\u0026ndash;75)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4050426Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0535306Z"
     },
     {
       "display_name": "Marcia Jewell Emerson Gay",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16841,13 +16941,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4051192Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0537242Z"
     },
     {
       "display_name": "Mark Raymond Emerson",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16858,13 +16958,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 14 Jun 1905; Died: 25 Mar 1973 (aged 67)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4051971Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0540244Z"
     },
     {
       "display_name": "Martha Gravenow Schmelter",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16875,13 +16975,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4052735Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0542076Z"
     },
     {
       "display_name": "Martha H. Coke Holderman",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16892,13 +16992,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4053485Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0543975Z"
     },
     {
       "display_name": "Mary E. Holderman",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16909,13 +17009,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4054290Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0546055Z"
     },
     {
       "display_name": "Mary E. Turner Bryant",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16926,13 +17026,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4055067Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0548717Z"
     },
     {
       "display_name": "Mary Isabella Hillman Scofield",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16943,13 +17043,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4055825Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0550779Z"
     },
     {
       "display_name": "Mary Johansson Schlorff",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16960,13 +17060,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4056593Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0552628Z"
     },
     {
       "display_name": "Mary McCabe",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16977,13 +17077,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4057363Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0554503Z"
     },
     {
       "display_name": "Mary Rice Shapley",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -16994,13 +17094,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: TG/code: TG762503; Born: Feb 1849; Parents: Ica Foster Rice, Kezia Bair",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4058164Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0558481Z"
     },
     {
       "display_name": "Mathia Lunde Shapley",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17011,13 +17111,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4058946Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0560620Z"
     },
     {
       "display_name": "Mattie E. Boyer Ball",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17028,13 +17128,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4059713Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0562654Z"
     },
     {
       "display_name": "Maude Belle Shapley Shankland",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17045,13 +17145,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4060470Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0565945Z"
     },
     {
       "display_name": "Milton Rufus Bailey",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17062,13 +17162,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4061376Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0567718Z"
     },
     {
       "display_name": "Minnie Schlorff Andrews",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17079,13 +17179,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 1 Mar 1905; Died: 12 Apr 1946 (aged 41)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4062161Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0569470Z"
     },
     {
       "display_name": "Myra Scofield Poe",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17096,13 +17196,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4062963Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0571246Z"
     },
     {
       "display_name": "Nettie Emmaline Kirkendoll Bryant",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17113,13 +17213,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4063716Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0573098Z"
     },
     {
       "display_name": "Olive Gertrude Stafford Shapley Dawley",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17130,13 +17230,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4064469Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0574944Z"
     },
     {
       "display_name": "Otis Commodore Bailey",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17147,13 +17247,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4065236Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0576735Z"
     },
     {
       "display_name": "Otis Emerson",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17164,13 +17264,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4066012Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0578502Z"
     },
     {
       "display_name": "Percy Wayne Shapley",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [
         "William Shapley"
       ],
@@ -17183,13 +17283,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 6 May 1901; Died: 11 Sep 1946 (aged 45)\r\nUnverified data from captured ghtree snapshot: Born: 6 May 1901; Died: 11 Sep 1946 (aged 45); Details: birth_date: 6 May 1901; birth_location: Floyd County, Iowa, USA; death_date: 11 Sep 1946 (aged 45); death_location: Pasco, Franklin County, Washington, USA",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4066883Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0580379Z"
     },
     {
       "display_name": "Phillip Hull Emerson",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17200,13 +17300,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4067667Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0582478Z"
     },
     {
       "display_name": "Rachel Emma Lineberry Bailey",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17217,13 +17317,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4068418Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0584689Z"
     },
     {
       "display_name": "Rev William Jasper Bowman",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17234,13 +17334,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4069167Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0586792Z"
     },
     {
       "display_name": "Ronald Mayo Shapley",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17251,13 +17351,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4069930Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0588858Z"
     },
     {
       "display_name": "Rosa Ann \u201CRosie\u201D Prickett Smith Washburn Clawson",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17268,13 +17368,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 30 Jul 1869; Died: 28 Oct 1952 (aged 83)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4070685Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0594094Z"
     },
     {
       "display_name": "Samuel H. Holderman",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17285,13 +17385,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 9 Oct 1828; Died: 14 Dec 1886 (aged 58)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4071446Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0596168Z"
     },
     {
       "display_name": "Stanley Cushman Emerson",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17302,13 +17402,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4072202Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0598003Z"
     },
     {
       "display_name": "Sylvia Adelia Shapley Roberts",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17319,13 +17419,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4072953Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0599725Z"
     },
     {
       "display_name": "Venza E. Bowman Rodgers",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17336,13 +17436,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4073703Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0601461Z"
     },
     {
       "display_name": "Walter F \u0022Bud\u0022 Hensel",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17353,13 +17453,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4074468Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0603265Z"
     },
     {
       "display_name": "Walter F. Hensel",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17370,13 +17470,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4075229Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0605018Z"
     },
     {
       "display_name": "William Ira \u201CWill\u201D Shapley",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17387,13 +17487,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 10 Oct 1871; Died: 1 Sep 1940 (aged 68)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4075976Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0606716Z"
     },
     {
       "display_name": "William Joseph Hillman",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17404,13 +17504,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4076725Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0608420Z"
     },
     {
       "display_name": "William Schlorff",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17421,13 +17521,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 1867; Died: 1937 (aged 69\u201370)",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4077501Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0610123Z"
     },
     {
       "display_name": "Elena Margaretha Johannsen",
       "tg_number": "",
-      "born": "See original notes",
-      "died": "See original notes",
+      "born": "1836",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [
@@ -17443,13 +17543,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 01/01/1836; Died: 01/01/1920; Details: birth_date: 01/01/1836; birth_location: Germany; death_date: 01/01/1920; death_location: Germany",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4078441Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0612223Z"
     },
     {
       "display_name": "William (John Ludwig) Schlorf",
       "tg_number": "",
-      "born": "See original notes",
-      "died": "See original notes",
+      "born": "1937",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [],
@@ -17460,13 +17560,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 21JUL1867; Died: 01/01/1937; Details: birth_date: 21JUL1867; death_date: 01/01/1937; death_location: Wisconsin, USA",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4079224Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0614223Z"
     },
     {
       "display_name": "Abram1 Holderman",
       "tg_number": "",
-      "born": "See original notes",
-      "died": "See original notes",
+      "born": "8 Feb 1781",
+      "died": "Not recorded",
       "parents": [
         "Jacob Holderman",
         "Madalena Holderman"
@@ -17480,13 +17580,13 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 8 Feb 1781; Died: 8 May 1861; Details: birth_date: 8 Feb 1781; birth_location: Chester County, Pennsylvania, USA; death_date: 8 May 1861; death_location: Kendall County, Illinois, USA\r\nUnverified data from captured ghtree snapshot: Born: 8 Feb 1781; Died: 8 May 1861; Details: birth_date: 8 Feb 1781; birth_location: Chester County, Pennsylvania, USA1; death_date: 8 May 1861; death_location: Kendall County, Illinois, USA1",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4080034Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0616111Z"
     },
     {
       "display_name": "Jacob Holderman",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [
@@ -17502,13 +17602,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4081097Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0618049Z"
     },
     {
       "display_name": "Madalena Holderman",
       "tg_number": "",
       "born": "See original notes",
-      "died": "See original notes",
+      "died": "Not recorded",
       "parents": [],
       "spouse": [],
       "other_parents": [
@@ -17524,13 +17624,13 @@
       "record_override": null,
       "notes": "",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4082067Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0619943Z"
     },
     {
       "display_name": "Abram1 Holderman1",
       "tg_number": "",
-      "born": "See original notes",
-      "died": "See original notes",
+      "born": "8 Feb 1781",
+      "died": "Not recorded",
       "parents": [
         "Jacob Holderman",
         "Madalena Holderman"
@@ -17544,26 +17644,7 @@
       "record_override": null,
       "notes": "Unverified data from captured ghtree snapshot: Born: 8 Feb 1781; Died: 8 May 1861; Details: birth_date: 8 Feb 1781; birth_location: Chester County, Pennsylvania, USA1; death_date: 8 May 1861; death_location: Kendall County, Illinois, USA1",
       "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4082916Z"
-    },
-    {
-      "display_name": "Fri20",
-      "tg_number": "TG207225",
-      "born": "See original notes",
-      "died": "See original notes",
-      "parents": [],
-      "spouse": [
-        "Jeremiah O\u0027Neal"
-      ],
-      "other_parents": [],
-      "children": [],
-      "details": "",
-      "duplicate": false,
-      "original_name": "Fri20",
-      "record_override": null,
-      "notes": "",
-      "verify": "",
-      "captured_at_utc": "2026-11-20T16:25:00.4083845Z"
+      "captured_at_utc": "2026-11-20T20:12:19.0621778Z"
     }
   ]
 }
