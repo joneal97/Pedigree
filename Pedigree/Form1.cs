@@ -29,11 +29,20 @@ using System.Text.Json;
 using System.Text.Json.Nodes;
 using System.Text.RegularExpressions;
 using System.Windows.Forms;
+using System.Buffers.Binary;
 
 namespace Pedigree
 {
+
     public partial class Form1 : Form
     {
+        // Add these members inside Form1:
+        private const string RelativesFolder = @"C:\Users\161119\source\repos\Pedigree\Pedigree\Relatives";
+        private static readonly uint[] RelativesKey =
+        {
+    0xE2C9F3A7, 0x65408D1B, 0xE3C7A9F2, 0x54806B1D
+};
+
         // The original imported JSON is retained as a tree. Only explicit new records/links are appended.
         // We don't flatten the source to a new schema or discard unknown metadata.
         private JsonObject? _document;
@@ -497,8 +506,12 @@ namespace Pedigree
                 do code = $"UF{nextUf++:D6}"; while (usedCodes.Contains(code));
                 identifiers.Add(new JsonObject
                 {
-                    ["display_name"] = name, ["code"] = code, ["kind"] = "UF", ["permanent"] = 0,
-                    ["source_url"] = GhtreeUrl, ["source_sha256"] = sha256
+                    ["display_name"] = name,
+                    ["code"] = code,
+                    ["kind"] = "UF",
+                    ["permanent"] = 0,
+                    ["source_url"] = GhtreeUrl,
+                    ["source_sha256"] = sha256
                 });
                 usedCodes.Add(code);
                 addedIdentifiers++;
@@ -578,9 +591,152 @@ namespace Pedigree
         private void Form1_Load(object sender, EventArgs e)
         {
             InitializeView();
+            InitializeEncryptedRelativesResearchTab();
             CreateExperimentalView();
             tabControl.TabPages.Remove(mainTabPage);
             tabControl.SelectedTab = experimentalTabPage;
+        }
+        private void Research_Click(object sender, EventArgs e)
+        {
+            // The Research tab is initialized during Form1_Load.
+        }
+
+        private void InitializeEncryptedRelativesResearchTab()
+        {
+            Research.BackColor = Color.White;
+            var layout = new TableLayoutPanel
+            {
+                Dock = DockStyle.Fill,
+                Padding = new Padding(18),
+                ColumnCount = 2,
+                RowCount = 2
+            };
+            layout.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 240F));
+            layout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
+            layout.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
+            layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 40F));
+
+            var filesPanel = new FlowLayoutPanel
+            {
+                Dock = DockStyle.Fill,
+                FlowDirection = FlowDirection.TopDown,
+                WrapContents = false,
+                AutoScroll = true
+            };
+            var viewer = new TextBox
+            {
+                Dock = DockStyle.Fill,
+                Multiline = true,
+                ReadOnly = true,
+                ScrollBars = ScrollBars.Both,
+                WordWrap = false,
+                Font = new Font("Consolas", 10F)
+            };
+            var status = new Label { Dock = DockStyle.Fill, TextAlign = ContentAlignment.MiddleLeft };
+            var reload = new Button { Text = "Refresh file list", Width = 140, Height = 32 };
+            reload.Click += (_, __) => PopulateRelativesButtons(filesPanel, viewer, status);
+
+            layout.Controls.Add(filesPanel, 0, 0);
+            layout.Controls.Add(viewer, 1, 0);
+            layout.Controls.Add(reload, 0, 1);
+            layout.Controls.Add(status, 1, 1);
+            Research.Controls.Clear();
+            Research.Controls.Add(layout);
+            PopulateRelativesButtons(filesPanel, viewer, status);
+        }
+
+        private void PopulateRelativesButtons(FlowLayoutPanel filesPanel, TextBox viewer, Label status)
+        {
+            filesPanel.Controls.Clear();
+            viewer.Clear();
+            if (!Directory.Exists(RelativesFolder))
+            {
+                status.Text = "Relatives directory not found: " + RelativesFolder;
+                return;
+            }
+
+            var files = Directory.GetFiles(RelativesFolder, "*.enc")
+                .OrderBy(path => Path.GetFileName(path), StringComparer.OrdinalIgnoreCase).ToArray();
+
+            if (files.Length == 0)
+            {
+                status.Text = "No .enc files found.";
+                return;
+            }
+
+            foreach (string file in files)
+            {
+                string path = file;
+                var button = new Button
+                {
+                    Text = Path.GetFileNameWithoutExtension(path),
+                    Width = 210,
+                    Height = 38,
+                    Margin = new Padding(4),
+                    BackColor = Color.FromArgb(225, 236, 252)
+                };
+                button.Click += (_, __) =>
+                {
+                    try
+                    {
+                        viewer.Text = DecryptRelativesFile(path);
+                        status.Text = "Opened: " + Path.GetFileName(path);
+                    }
+                    catch (Exception ex)
+                    {
+                        viewer.Clear();
+                        status.Text = "Unable to decrypt " + Path.GetFileName(path);
+                        MessageBox.Show(this, ex.Message, "Decryption error",
+                            MessageBoxButtons.OK, MessageBoxIcon.Error);
+                    }
+                };
+                filesPanel.Controls.Add(button);
+            }
+            status.Text = files.Length + " encrypted file(s) found.";
+        }
+
+        private string DecryptRelativesFile(string path)
+        {
+            byte[] fileBytes = File.ReadAllBytes(path);
+            if (fileBytes.Length < 12)
+                throw new InvalidDataException("File is too short to contain the PHS1 header and counter.");
+            if (Encoding.ASCII.GetString(fileBytes, 0, 4) != "PHS1")
+                throw new InvalidDataException("File header is not PHS1.");
+
+            ulong counter = BinaryPrimitives.ReadUInt64LittleEndian(fileBytes.AsSpan(4, 8));
+            int cipherLength = fileBytes.Length - 12;
+            byte[] plaintext = new byte[cipherLength];
+
+            for (int offset = 0; offset < cipherLength; offset += 8)
+            {
+                byte[] keystream = XteaEncryptCounter(counter);
+                int count = Math.Min(8, cipherLength - offset);
+                for (int i = 0; i < count; i++)
+                    plaintext[offset + i] = (byte)(fileBytes[12 + offset + i] ^ keystream[i]);
+                counter = unchecked(counter + 1UL);
+            }
+
+            return Encoding.UTF8.GetString(plaintext);
+        }
+
+        private static byte[] XteaEncryptCounter(ulong counter)
+        {
+            uint v0 = (uint)counter;
+            uint v1 = (uint)(counter >> 32);
+            uint sum = 0;
+            const uint delta = 0x9E3779B9;
+
+            for (int round = 0; round < 32; round++)
+            {
+                v0 += (((v1 << 4) ^ (v1 >> 5)) + v1) ^ (sum + RelativesKey[sum & 3]);
+                sum += delta;
+                v1 += (((v0 << 4) ^ (v0 >> 5)) + v0) ^ (sum + RelativesKey[(sum >> 11) & 3]);
+            }
+
+            byte[] output = new byte[8];
+            BinaryPrimitives.WriteUInt32LittleEndian(output.AsSpan(0, 4), v0);
+            BinaryPrimitives.WriteUInt32LittleEndian(output.AsSpan(4, 4), v1);
+            return output;
         }
 
         private void InitializeDeathStatusControls()
@@ -1694,7 +1850,10 @@ namespace Pedigree
                 string tg = UniqueTg();
                 localIdentifiers.Add(new JsonObject
                 {
-                    ["display_name"] = name, ["code"] = tg, ["kind"] = "TG", ["permanent"] = 0
+                    ["display_name"] = name,
+                    ["code"] = tg,
+                    ["kind"] = "TG",
+                    ["permanent"] = 0
                 });
                 knownCodes.Add(tg);
                 identifiersAdded++;
@@ -2037,13 +2196,13 @@ namespace Pedigree
             var spousePairs = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
             var spousePairNames = new List<(string First, string Second)>();
             foreach (PersonRow person in _people)
-            foreach (string partner in SpousesOf(person.Name).Concat(CoparentsOf(person.Name)))
-            {
-                if (person.Name.Equals(partner, StringComparison.OrdinalIgnoreCase)) continue;
-                string first = string.Compare(person.Name, partner, StringComparison.OrdinalIgnoreCase) <= 0 ? person.Name : partner;
-                string second = first.Equals(person.Name, StringComparison.OrdinalIgnoreCase) ? partner : person.Name;
-                if (spousePairs.Add(first + "\u001f" + second)) spousePairNames.Add((first, second));
-            }
+                foreach (string partner in SpousesOf(person.Name).Concat(CoparentsOf(person.Name)))
+                {
+                    if (person.Name.Equals(partner, StringComparison.OrdinalIgnoreCase)) continue;
+                    string first = string.Compare(person.Name, partner, StringComparison.OrdinalIgnoreCase) <= 0 ? person.Name : partner;
+                    string second = first.Equals(person.Name, StringComparison.OrdinalIgnoreCase) ? partner : person.Name;
+                    if (spousePairs.Add(first + "\u001f" + second)) spousePairNames.Add((first, second));
+                }
 
             foreach (var pair in spousePairNames)
             {
@@ -2125,7 +2284,7 @@ namespace Pedigree
             layout.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
             layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 34F));
             layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 46F));
-                var personLabel = new Label { Dock = DockStyle.Fill, Font = new Font("Segoe UI", 11F, FontStyle.Bold), Text = person, TextAlign = ContentAlignment.MiddleLeft };
+            var personLabel = new Label { Dock = DockStyle.Fill, Font = new Font("Segoe UI", 11F, FontStyle.Bold), Text = person, TextAlign = ContentAlignment.MiddleLeft };
             var reasonLabel = new Label { Dock = DockStyle.Fill, Text = reason, TextAlign = ContentAlignment.MiddleLeft };
             var dateBox = new TextBox { Dock = DockStyle.Fill, Text = currentDate ?? "", PlaceholderText = "Four-digit birth year, e.g. 1926" };
             var actions = new FlowLayoutPanel { Dock = DockStyle.Fill, FlowDirection = FlowDirection.RightToLeft, WrapContents = false };
@@ -2702,7 +2861,9 @@ namespace Pedigree
             if (string.IsNullOrWhiteSpace(note)) return;
             SupplementalArray("person_notes").Add(new JsonObject
             {
-                ["display_name"] = person, ["note"] = note, ["source"] = "user-entered",
+                ["display_name"] = person,
+                ["note"] = note,
+                ["source"] = "user-entered",
                 ["verified"] = false
             });
             RefreshPeople(person);
@@ -2719,8 +2880,11 @@ namespace Pedigree
                 throw new InvalidOperationException("This spouse relationship already exists.");
             spouses.Add(new JsonObject
             {
-                ["person1"] = first, ["person2"] = second, ["relation"] = "spouse",
-                ["source"] = "user-entered", ["permanent"] = 0
+                ["person1"] = first,
+                ["person2"] = second,
+                ["relation"] = "spouse",
+                ["source"] = "user-entered",
+                ["permanent"] = 0
             });
         }
 
@@ -2969,9 +3133,13 @@ namespace Pedigree
             var people = new JsonArray();
             void Add(string name, string role, int year) => people.Add(new JsonObject
             {
-                ["display_name"] = name, ["role"] = role, ["birth_year"] = year,
+                ["display_name"] = name,
+                ["role"] = role,
+                ["birth_year"] = year,
                 ["source_apa"] = "Author, A. A. (2026). Family record title. Archive or database.",
-                ["findagrave"] = "", ["tg_number"] = "", ["tree_marker"] = ""
+                ["findagrave"] = "",
+                ["tg_number"] = "",
+                ["tree_marker"] = ""
             });
             Add("Subject Example", "subject", 1974);
             Add("Father Example", "father", 1948);
@@ -3229,7 +3397,7 @@ namespace Pedigree
                 ["read_only"] = true,
                 ["read_only_notice"] = "This is a read-only family tree export. Editing this file does not change the Pedigree program until it is imported.",
                 ["instructions"] = ChatGptInstructions(),
-                ["examples"] = JsonNode.Parse("[{\"description\":\"Dudley McCabe and Linda McCabe have Kerrie McCabe\",\"updates\":{\"people\":[{\"display_name\":\"Linda McCabe\",\"source_apa\":\"Author, A. (2026). Record title. Archive.\",\"findagrave\":\"\"},{\"display_name\":\"Kerrie McCabe\",\"source_apa\":\"Author, A. (2026). Record title. Archive.\",\"findagrave\":\"\"}],\"relationships\":[{\"child\":\"Kerrie McCabe\",\"parent\":\"Dudley McCabe\",\"relation\":\"parent\"},{\"child\":\"Kerrie McCabe\",\"parent\":\"Linda McCabe\",\"relation\":\"parent\"}],\"spouse_relationships\":[{\"person1\":\"Dudley McCabe\",\"person2\":\"Linda McCabe\",\"relation\":\"spouse\"}]}}]")!, 
+                ["examples"] = JsonNode.Parse("[{\"description\":\"Dudley McCabe and Linda McCabe have Kerrie McCabe\",\"updates\":{\"people\":[{\"display_name\":\"Linda McCabe\",\"source_apa\":\"Author, A. (2026). Record title. Archive.\",\"findagrave\":\"\"},{\"display_name\":\"Kerrie McCabe\",\"source_apa\":\"Author, A. (2026). Record title. Archive.\",\"findagrave\":\"\"}],\"relationships\":[{\"child\":\"Kerrie McCabe\",\"parent\":\"Dudley McCabe\",\"relation\":\"parent\"},{\"child\":\"Kerrie McCabe\",\"parent\":\"Linda McCabe\",\"relation\":\"parent\"}],\"spouse_relationships\":[{\"person1\":\"Dudley McCabe\",\"person2\":\"Linda McCabe\",\"relation\":\"spouse\"}]}}]")!,
                 ["tree"] = _document!.DeepClone(),
                 ["updates"] = updates
             };
@@ -3294,8 +3462,10 @@ namespace Pedigree
                         throw new InvalidDataException($"The identifier {code} is already assigned.");
                     var person = new JsonObject
                     {
-                        ["person_no"] = nextPerson++, ["display_name"] = name,
-                        ["details"] = Value(source, "details"), ["name_permanent"] = 0,
+                        ["person_no"] = nextPerson++,
+                        ["display_name"] = name,
+                        ["details"] = Value(source, "details"),
+                        ["name_permanent"] = 0,
                         ["source_apa"] = Value(source, "source_apa"),
                         ["findagrave"] = Value(source, "findagrave")
                     };
@@ -3304,7 +3474,8 @@ namespace Pedigree
                     PeopleArray.Add(person);
                     IdentifierArray.Add(new JsonObject
                     {
-                        ["display_name"] = name, ["code"] = code,
+                        ["display_name"] = name,
+                        ["code"] = code,
                         ["kind"] = string.IsNullOrWhiteSpace(supplied) ? "UF" : "TG",
                         ["permanent"] = 1
                     });
@@ -3555,15 +3726,21 @@ namespace Pedigree
                 AddSection("Spouse connections", spouses.Where(x => Value(x, "person1") == name || Value(x, "person2") == name));
             using var dialog = new Form
             {
-                Text = name + " - All Recorded Information", ClientSize = new Size(950, 720),
-                MinimumSize = new Size(610, 450), StartPosition = FormStartPosition.CenterParent,
+                Text = name + " - All Recorded Information",
+                ClientSize = new Size(950, 720),
+                MinimumSize = new Size(610, 450),
+                StartPosition = FormStartPosition.CenterParent,
                 Font = new Font("Segoe UI", 10F)
             };
             var notes = new TextBox
             {
-                Multiline = true, ReadOnly = true, Dock = DockStyle.Fill,
-                ScrollBars = ScrollBars.Both, Font = new Font("Consolas", 10F),
-                WordWrap = false, Text = string.Join("\r\n\r\n", sections)
+                Multiline = true,
+                ReadOnly = true,
+                Dock = DockStyle.Fill,
+                ScrollBars = ScrollBars.Both,
+                Font = new Font("Consolas", 10F),
+                WordWrap = false,
+                Text = string.Join("\r\n\r\n", sections)
             };
             dialog.Controls.Add(notes);
             dialog.ShowDialog(this);
@@ -3573,10 +3750,13 @@ namespace Pedigree
         {
             using var dialog = new Form
             {
-                Text = "Edit Family Record", Width = 620, Height = 500,
+                Text = "Edit Family Record",
+                Width = 620,
+                Height = 500,
                 StartPosition = FormStartPosition.CenterParent,
                 FormBorderStyle = FormBorderStyle.FixedDialog,
-                MaximizeBox = false, MinimizeBox = false
+                MaximizeBox = false,
+                MinimizeBox = false
             };
             var nameBox = new TextBox { Left = 150, Top = 20, Width = 420, Text = person.Name };
             var tgBox = new TextBox { Left = 150, Top = 55, Width = 420, Text = person.Tg };
@@ -3670,7 +3850,8 @@ namespace Pedigree
             var heading = new Label
             {
                 Text = "My Family Tree  |  About the Project",
-                Dock = DockStyle.Fill, TextAlign = ContentAlignment.MiddleLeft,
+                Dock = DockStyle.Fill,
+                TextAlign = ContentAlignment.MiddleLeft,
                 Font = new Font("Segoe UI", 17F, FontStyle.Bold),
                 ForeColor = Color.FromArgb(41, 74, 122)
             };
@@ -3682,9 +3863,15 @@ namespace Pedigree
 
             static TextBox ReadOnlyPage(string value) => new TextBox
             {
-                Text = value, Multiline = true, ReadOnly = true, Dock = DockStyle.Fill,
-                ScrollBars = ScrollBars.Both, WordWrap = true, BorderStyle = BorderStyle.None,
-                Font = new Font("Segoe UI", 11F), BackColor = Color.White,
+                Text = value,
+                Multiline = true,
+                ReadOnly = true,
+                Dock = DockStyle.Fill,
+                ScrollBars = ScrollBars.Both,
+                WordWrap = true,
+                BorderStyle = BorderStyle.None,
+                Font = new Font("Segoe UI", 11F),
+                BackColor = Color.White,
                 ShortcutsEnabled = true
             };
 
@@ -3712,8 +3899,12 @@ namespace Pedigree
             familyLayout.RowStyles.Add(new RowStyle(SizeType.Absolute, 50F));
             familyLayout.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
             familyLayout.RowStyles.Add(new RowStyle(SizeType.Absolute, 64F));
-            var familyCount = new Label { Dock = DockStyle.Fill, TextAlign = ContentAlignment.MiddleLeft,
-                Font = new Font("Segoe UI", 12F, FontStyle.Bold) };
+            var familyCount = new Label
+            {
+                Dock = DockStyle.Fill,
+                TextAlign = ContentAlignment.MiddleLeft,
+                Font = new Font("Segoe UI", 12F, FontStyle.Bold)
+            };
             var memberList = new ListBox { Dock = DockStyle.Fill, Font = new Font("Segoe UI", 11F) };
             void RefreshAboutMembers(string? selectedName = null)
             {
@@ -3732,8 +3923,13 @@ namespace Pedigree
             var actions = new FlowLayoutPanel { Dock = DockStyle.Fill, WrapContents = true, AutoScroll = true };
             Button Action(string label, Action perform)
             {
-                var button = new Button { Text = label, Width = 148, Height = 43,
-                    BackColor = Color.FromArgb(225, 236, 252) };
+                var button = new Button
+                {
+                    Text = label,
+                    Width = 148,
+                    Height = 43,
+                    BackColor = Color.FromArgb(225, 236, 252)
+                };
                 button.Click += (_, __) => perform();
                 actions.Controls.Add(button);
                 return button;
@@ -3779,8 +3975,15 @@ namespace Pedigree
             familyLayout.Controls.Add(actions, 0, 2);
             family.Controls.Add(familyLayout);
 
-            var close = new Button { Text = "Close", Dock = DockStyle.Right, Width = 130,
-                Height = 40, DialogResult = DialogResult.OK, BackColor = Color.FromArgb(225, 236, 252) };
+            var close = new Button
+            {
+                Text = "Close",
+                Dock = DockStyle.Right,
+                Width = 130,
+                Height = 40,
+                DialogResult = DialogResult.OK,
+                BackColor = Color.FromArgb(225, 236, 252)
+            };
             var footer = new Panel { Dock = DockStyle.Fill };
             footer.Controls.Add(close);
             layout.Controls.Add(heading, 0, 0);
@@ -3790,5 +3993,6 @@ namespace Pedigree
             window.AcceptButton = close;
             window.ShowDialog(this);
         }
+
     }
 }
