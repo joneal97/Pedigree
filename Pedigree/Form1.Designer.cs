@@ -1,4 +1,4 @@
-//Copyright (c) November 6, 2026 Jeremiah Burke O'Neal
+//Copyright (c) November 6, 2026 Jeremiah Burke O'Neal.
 
 //Permission is hereby granted, free of charge, to any person obtaining a copy
 //of this software and associated documentation files (the "Software"), to deal
