@@ -609,10 +609,11 @@ namespace Pedigree
                 Dock = DockStyle.Fill,
                 Padding = new Padding(18),
                 ColumnCount = 2,
-                RowCount = 2
+                RowCount = 3
             };
             layout.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 240F));
             layout.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
+            layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 44F));
             layout.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
             layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 40F));
 
@@ -635,11 +636,33 @@ namespace Pedigree
             var status = new Label { Dock = DockStyle.Fill, TextAlign = ContentAlignment.MiddleLeft };
             var reload = new Button { Text = "Refresh file list", Width = 140, Height = 32 };
             reload.Click += (_, __) => PopulateRelativesButtons(filesPanel, viewer, status);
+            var export = new Button { Text = "Export ptree JSON files", Width = 180, Height = 32 };
+            export.Click += (_, __) => ExportPtreeJsonFiles(status);
+            var saveDecrypted = new Button { Text = "Save decrypted ptree files", Width = 190, Height = 32 };
+            saveDecrypted.Click += (_, __) => SaveDecryptedPtreeFiles(status);
+            var topLeftButtons = new FlowLayoutPanel
+            {
+                Dock = DockStyle.Fill,
+                FlowDirection = FlowDirection.LeftToRight,
+                WrapContents = false,
+                AutoSize = false
+            };
+            topLeftButtons.Controls.Add(saveDecrypted);
+            var bottomButtons = new FlowLayoutPanel
+            {
+                Dock = DockStyle.Fill,
+                FlowDirection = FlowDirection.LeftToRight,
+                WrapContents = false,
+                AutoSize = false
+            };
+            bottomButtons.Controls.Add(reload);
+            bottomButtons.Controls.Add(export);
 
-            layout.Controls.Add(filesPanel, 0, 0);
-            layout.Controls.Add(viewer, 1, 0);
-            layout.Controls.Add(reload, 0, 1);
-            layout.Controls.Add(status, 1, 1);
+            layout.Controls.Add(topLeftButtons, 0, 0);
+            layout.Controls.Add(filesPanel, 0, 1);
+            layout.Controls.Add(viewer, 1, 1);
+            layout.Controls.Add(bottomButtons, 0, 2);
+            layout.Controls.Add(status, 1, 2);
             Research.Controls.Clear();
             Research.Controls.Add(layout);
             PopulateRelativesButtons(filesPanel, viewer, status);
@@ -693,6 +716,179 @@ namespace Pedigree
                 filesPanel.Controls.Add(button);
             }
             status.Text = files.Length + " encrypted file(s) found.";
+        }
+
+        private void SaveDecryptedPtreeFiles(Label status)
+        {
+            if (!Directory.Exists(RelativesFolder))
+            {
+                status.Text = "Relatives directory not found: " + RelativesFolder;
+                MessageBox.Show(this, status.Text, "Save decrypted files", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+                return;
+            }
+
+            string[] sourceFiles = Directory.GetFiles(RelativesFolder, "*.enc", SearchOption.TopDirectoryOnly)
+                .OrderBy(path => Path.GetFileName(path), StringComparer.OrdinalIgnoreCase).ToArray();
+            if (sourceFiles.Length == 0)
+            {
+                status.Text = "No encrypted .enc files found.";
+                MessageBox.Show(this, status.Text, "Save decrypted files", MessageBoxButtons.OK, MessageBoxIcon.Information);
+                return;
+            }
+
+            string outputDir = @"E:\decrypted-s";
+            Directory.CreateDirectory(outputDir);
+            int saved = 0;
+            var failures = new List<string>();
+
+            foreach (string sourcePath in sourceFiles)
+            {
+                try
+                {
+                    string decryptedText = DecryptRelativesFile(sourcePath);
+                    string outputName = Path.GetFileNameWithoutExtension(sourcePath) + ".txt";
+                    File.WriteAllText(Path.Combine(outputDir, outputName), decryptedText, new UTF8Encoding(false));
+                    saved++;
+                }
+                catch (Exception ex)
+                {
+                    failures.Add(Path.GetFileName(sourcePath) + ": " + ex.Message);
+                }
+            }
+
+            status.Text = "Saved " + saved + " decrypted file(s) to " + outputDir +
+                (failures.Count > 0 ? " (" + failures.Count + " failed)." : ".");
+            string message = "Saved " + saved + " decrypted file(s) to " + outputDir + ".";
+            if (failures.Count > 0)
+                message += "\r\n\r\nFailed files:\r\n" + string.Join("\r\n", failures);
+            MessageBox.Show(this, message, "Save decrypted files", MessageBoxButtons.OK,
+                failures.Count > 0 ? MessageBoxIcon.Warning : MessageBoxIcon.Information);
+        }
+
+        private void ExportPtreeJsonFiles(Label status)
+        {
+            using (var picker = new FolderBrowserDialog())
+            {
+                picker.Description = "Select the folder containing decrypted ptree*.txt files";
+                if (picker.ShowDialog(this) != DialogResult.OK) return;
+
+                string[] sourceFiles = Directory.GetFiles(picker.SelectedPath, "ptree*.txt", SearchOption.TopDirectoryOnly)
+                    .OrderBy(path => Path.GetFileName(path), StringComparer.OrdinalIgnoreCase).ToArray();
+                if (sourceFiles.Length == 0)
+                {
+                    MessageBox.Show(this, "No ptree*.txt files were found in the selected folder.", "Export",
+                        MessageBoxButtons.OK, MessageBoxIcon.Information);
+                    return;
+                }
+
+                string baseDir = @"E:\Research-december";
+                string unencryptedDir = Path.Combine(baseDir, "unencrypted");
+                string encryptedDir = Path.Combine(baseDir, "encrypted");
+                Directory.CreateDirectory(unencryptedDir);
+                Directory.CreateDirectory(encryptedDir);
+
+                string[] recordFields =
+                {
+                    "Name", "Sex", "Birth Date", "Birth place", "Birth year",
+                    "Name at naturalization", "date of Naturalization", "place of Naturalization",
+                    "AGE of Naturalization", "Court that performed the Naturalization",
+                    "source of Naturalization", "occupation", "name at death", "date of death",
+                    "place of death", "age of death", "cause of death", "source of death",
+                    "name of spouse", "name of father", "name of mother", "name of child",
+                    "date of marriage", "place of marriage", "source of marriage",
+                    "source of person or /home/we6jbo/.decrec-u/{persons full name and date of birth}.txt"
+                };
+
+                var options = new JsonSerializerOptions { WriteIndented = true };
+                int exported = 0;
+                foreach (string sourcePath in sourceFiles)
+                {
+                    string sourceText = File.ReadAllText(sourcePath, Encoding.UTF8);
+                    var blankRecords = new List<Dictionary<string, string>>(512);
+                    for (int i = 0; i < 512; i++)
+                    {
+                        var record = new Dictionary<string, string>(StringComparer.Ordinal);
+                        foreach (string field in recordFields) record[field] = string.Empty;
+                        blankRecords.Add(record);
+                    }
+
+                    var jsonObject = new Dictionary<string, object>
+                    {
+                        ["source_file"] = Path.GetFileName(sourcePath),
+                        ["source_text"] = sourceText,
+                        ["research_records"] = blankRecords
+                    };
+                    string json = JsonSerializer.Serialize(jsonObject, options);
+                    string fileName = Path.GetFileNameWithoutExtension(sourcePath) + ".json";
+                    string plainPath = Path.Combine(unencryptedDir, fileName);
+                    string encryptedPath = Path.Combine(encryptedDir, fileName);
+                    File.WriteAllText(plainPath, json, new UTF8Encoding(false));
+                    File.WriteAllBytes(encryptedPath, EncryptResearchJson(json));
+                    exported++;
+                }
+
+                string instructions =
+                    "Research JSON encryption/decryption instructions\r\n" +
+                    "=============================================\r\n\r\n" +
+                    "Files in the encrypted directory use the PHS1 file format: a 4-byte ASCII header (PHS1), " +
+                    "an 8-byte little-endian initial counter, followed by ciphertext.\r\n\r\n" +
+                    "Encryption: XTEA in counter (CTR-style) mode, 32 rounds, little-endian block/counter, " +
+                    "with each counter block encrypted and XORed with the plaintext block.\r\n\r\n" +
+                    "Key text: 040C28D3BB (ASCII). The key bytes are SHA-256 hashed; the first 16 bytes of " +
+                    "the hash are interpreted as four little-endian 32-bit XTEA key words.\r\n\r\n" +
+                    "To decrypt: verify the PHS1 header, read the counter from bytes 4-11 as a little-endian " +
+                    "UInt64, derive the XTEA key as described above, and XOR each ciphertext block with " +
+                    "the XTEA-encrypted counter block. Increment the counter by one for each 8-byte block. " +
+                    "The last block may be shorter than 8 bytes.\r\n\r\n" +
+                    "The unencrypted JSON files are in E:\\Research-december\\unencrypted\\.\r\n" +
+                    "The encrypted JSON files are in E:\\Research-december\\encrypted\\.\r\n";
+                File.WriteAllText(Path.Combine(baseDir, "decrypt-instructions.txt"), instructions, new UTF8Encoding(false));
+                status.Text = "Exported " + exported + " JSON file(s) to Research-december.";
+                MessageBox.Show(this, "Exported " + exported + " JSON file(s).", "Export complete",
+                    MessageBoxButtons.OK, MessageBoxIcon.Information);
+            }
+        }
+
+        private static byte[] EncryptResearchJson(string json)
+        {
+            byte[] plaintext = Encoding.UTF8.GetBytes(json);
+            byte[] keyBytes;
+            using (SHA256 sha = SHA256.Create()) keyBytes = sha.ComputeHash(Encoding.ASCII.GetBytes("040C28D3BB"));
+            uint[] key = new uint[4];
+            for (int i = 0; i < 4; i++) key[i] = BinaryPrimitives.ReadUInt32LittleEndian(keyBytes.AsSpan(i * 4, 4));
+
+            byte[] output = new byte[12 + plaintext.Length];
+            Encoding.ASCII.GetBytes("PHS1").CopyTo(output, 0);
+            ulong counter;
+            byte[] randomCounter = new byte[8];
+            RandomNumberGenerator.Fill(randomCounter);
+            counter = BinaryPrimitives.ReadUInt64LittleEndian(randomCounter);
+            BinaryPrimitives.WriteUInt64LittleEndian(output.AsSpan(4, 8), counter);
+
+            for (int offset = 0; offset < plaintext.Length; offset += 8)
+            {
+                byte[] stream = XteaEncryptResearchCounter(counter, key);
+                int count = Math.Min(8, plaintext.Length - offset);
+                for (int i = 0; i < count; i++) output[12 + offset + i] = (byte)(plaintext[offset + i] ^ stream[i]);
+                counter = unchecked(counter + 1UL);
+            }
+            return output;
+        }
+
+        private static byte[] XteaEncryptResearchCounter(ulong counter, uint[] key)
+        {
+            uint v0 = (uint)counter, v1 = (uint)(counter >> 32), sum = 0;
+            const uint delta = 0x9E3779B9;
+            for (int round = 0; round < 32; round++)
+            {
+                v0 += (((v1 << 4) ^ (v1 >> 5)) + v1) ^ (sum + key[sum & 3]);
+                sum += delta;
+                v1 += (((v0 << 4) ^ (v0 >> 5)) + v0) ^ (sum + key[(sum >> 11) & 3]);
+            }
+            byte[] block = new byte[8];
+            BinaryPrimitives.WriteUInt32LittleEndian(block.AsSpan(0, 4), v0);
+            BinaryPrimitives.WriteUInt32LittleEndian(block.AsSpan(4, 4), v1);
+            return block;
         }
 
         private string DecryptRelativesFile(string path)
