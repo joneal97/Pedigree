@@ -66,6 +66,9 @@ namespace Pedigree
         private readonly HashSet<string> _purpleCodes = new(StringComparer.OrdinalIgnoreCase);
         private readonly HashSet<string> _excludedChronologicalNames = new(StringComparer.OrdinalIgnoreCase);
         private Button? _deathStatusButton;
+        private LayoutWorkspace? _layoutWorkspace;
+        private int _personalCardFontScale = 100;
+        private bool _personalCardWindowOpen;
         private sealed record GeographyRow(string Name, string Location, string LocationBasis,
             string TimePeriod, string RecommendedSources, int Difficulty, string DifficultyReason);
         private sealed record PersonRow(string Name, string Tg, string Details, string Verify, string OriginalName)
@@ -594,8 +597,11 @@ namespace Pedigree
             InitializeEncryptedRelativesResearchTab();
             WinterResearchTab.AddTo(tabControl, this);
             CreateExperimentalView();
+            _layoutWorkspace = new LayoutWorkspace(this, tabControl, this);
+            _layoutWorkspace.AddTabs();
             tabControl.TabPages.Remove(mainTabPage);
-            tabControl.SelectedTab = experimentalTabPage;
+            if (tabControl.TabPages.Contains(experimentalTabPage)) tabControl.SelectedTab = experimentalTabPage;
+            else if (tabControl.TabPages.Count > 0) tabControl.SelectedIndex = 0;
         }
         private void Research_Click(object sender, EventArgs e)
         {
@@ -646,24 +652,18 @@ namespace Pedigree
                 Dock = DockStyle.Fill,
                 FlowDirection = FlowDirection.LeftToRight,
                 WrapContents = false,
-                AutoSize = false
+                AutoScroll = true
             };
             topLeftButtons.Controls.Add(saveDecrypted);
-            var bottomButtons = new FlowLayoutPanel
-            {
-                Dock = DockStyle.Fill,
-                FlowDirection = FlowDirection.LeftToRight,
-                WrapContents = false,
-                AutoSize = false
-            };
-            bottomButtons.Controls.Add(reload);
-            bottomButtons.Controls.Add(export);
+            topLeftButtons.Controls.Add(reload);
+            topLeftButtons.Controls.Add(export);
 
             layout.Controls.Add(topLeftButtons, 0, 0);
+            layout.SetColumnSpan(topLeftButtons, 2);
             layout.Controls.Add(filesPanel, 0, 1);
             layout.Controls.Add(viewer, 1, 1);
-            layout.Controls.Add(bottomButtons, 0, 2);
-            layout.Controls.Add(status, 1, 2);
+            layout.Controls.Add(status, 0, 2);
+            layout.SetColumnSpan(status, 2);
             Research.Controls.Clear();
             Research.Controls.Add(layout);
             PopulateRelativesButtons(filesPanel, viewer, status);
@@ -1015,8 +1015,121 @@ namespace Pedigree
             _experimentalView = new Form1(true);
             _experimentalView._mainViewOwner = this;
             _experimentalView.InitializeView();
+            _experimentalView.InitializePersonalCardTools();
             experimentalTabPage.Controls.Clear();
             experimentalTabPage.Controls.Add(_experimentalView.DetachMainLayout());
+        }
+
+        internal void ApplyPersonalCardLayout(IReadOnlyDictionary<string, bool> fields, int fontScale)
+        {
+            (_experimentalView ?? this).ApplyPersonalCardLayoutLocal(fields, fontScale);
+        }
+
+        internal IReadOnlyDictionary<string, bool> GetPersonalCardFields() =>
+            (_experimentalView ?? this).GetPersonalCardFieldsLocal();
+
+        internal int PersonalCardFontScale => (_experimentalView ?? this)._personalCardFontScale;
+
+        internal void OpenPersonalCardWindow() => (_experimentalView ?? this).OpenPersonalCardWindowLocal();
+
+        internal void SetLayoutStatus(string message) => UpdateStatus(message);
+
+        private void InitializePersonalCardTools()
+        {
+            var toolbar = new FlowLayoutPanel
+            {
+                Dock = DockStyle.Top,
+                Height = 38,
+                FlowDirection = FlowDirection.RightToLeft,
+                WrapContents = false,
+                Padding = new Padding(0, 0, 4, 0)
+            };
+            var open = new Button { Text = "Open Personal Card", Width = 165, Height = 32 };
+            open.Click += (_, _) => OpenPersonalCardWindowLocal();
+            var smaller = new Button { Text = "A−", Width = 44, Height = 32 };
+            smaller.Click += (_, _) => SetPersonalCardFontScale(Math.Max(70, _personalCardFontScale - 10));
+            var larger = new Button { Text = "A+", Width = 44, Height = 32 };
+            larger.Click += (_, _) => SetPersonalCardFontScale(Math.Min(180, _personalCardFontScale + 10));
+            toolbar.Controls.Add(open);
+            toolbar.Controls.Add(larger);
+            toolbar.Controls.Add(smaller);
+            var cardLayout = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 1, RowCount = 2, Padding = Padding.Empty };
+            cardLayout.RowStyles.Add(new RowStyle(SizeType.Absolute, 40F));
+            cardLayout.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
+            cardLayout.Controls.Add(toolbar, 0, 0);
+            cardLayout.Controls.Add(detailsTableLayout, 0, 1);
+            detailsPanel.Controls.Clear();
+            detailsPanel.Controls.Add(cardLayout);
+            rightTableLayout.RowStyles[0] = new RowStyle(SizeType.Percent, 70F);
+            rightTableLayout.RowStyles[1] = new RowStyle(SizeType.Percent, 30F);
+        }
+
+        private IReadOnlyDictionary<string, bool> GetPersonalCardFieldsLocal() => new Dictionary<string, bool>(StringComparer.OrdinalIgnoreCase)
+        {
+            ["Name"] = nameLabel.Visible,
+            ["TG Number"] = tgLabel.Visible,
+            ["Born"] = birthLabel.Visible,
+            ["Died"] = deathLabel.Visible,
+            ["Parents"] = parentsLabel.Visible,
+            ["Spouse"] = spouseLabel.Visible,
+            ["Children"] = childrenLabel.Visible,
+            ["Fun Fact"] = funFactLabel.Visible
+        };
+
+        private void ApplyPersonalCardLayoutLocal(IReadOnlyDictionary<string, bool> fields, int fontScale)
+        {
+            _personalCardFontScale = Math.Clamp(fontScale, 70, 180);
+            SetCardField("Name", nameLabel, nameValueLabel, 0);
+            SetCardField("TG Number", tgLabel, tgValueLabel, 1);
+            SetCardField("Born", birthLabel, birthValueLabel, 2);
+            SetCardField("Died", deathLabel, detailsTableLayout.GetControlFromPosition(1, 3) ?? deathValueLabel, 3);
+            SetCardField("Parents", parentsLabel, parentsValueLabel, 4);
+            SetCardField("Spouse", spouseLabel, spouseValueLabel, 5);
+            SetCardField("Children", childrenLabel, childrenValueLabel, 6);
+            SetCardField("Fun Fact", funFactLabel, funFactTextBox, 7);
+            foreach (Control control in new Control[]
+            {
+                nameLabel, nameValueLabel, tgLabel, tgValueLabel, birthLabel, birthValueLabel,
+                deathLabel, deathValueLabel, parentsLabel, parentsValueLabel, spouseLabel,
+                spouseValueLabel, childrenLabel, childrenValueLabel, funFactLabel, funFactTextBox
+            })
+                control.Font = new Font("Segoe UI", 10F * _personalCardFontScale / 100F, control.Font.Style);
+            detailsTableLayout.PerformLayout();
+
+            void SetCardField(string name, Control label, Control value, int row)
+            {
+                bool visible = !fields.TryGetValue(name, out bool configured) || configured;
+                label.Visible = visible;
+                value.Visible = visible;
+                detailsTableLayout.RowStyles[row].SizeType = visible ? (row == 7 ? SizeType.Percent : SizeType.Absolute) : SizeType.Absolute;
+                detailsTableLayout.RowStyles[row].Height = visible ? (row == 7 ? 100F : 44F) : 0F;
+            }
+        }
+
+        private void SetPersonalCardFontScale(int scale)
+        {
+            ApplyPersonalCardLayoutLocal(GetPersonalCardFieldsLocal(), scale);
+            _mainViewOwner?._layoutWorkspace?.SavePersonalCardFontScale(_personalCardFontScale);
+        }
+
+        private void OpenPersonalCardWindowLocal()
+        {
+            if (_personalCardWindowOpen) return;
+            _personalCardWindowOpen = true;
+            Control? parent = detailsPanel.Parent;
+            if (parent == null) { _personalCardWindowOpen = false; return; }
+            parent.Controls.Remove(detailsPanel);
+            var window = new Form { Text = "Personal Card", StartPosition = FormStartPosition.CenterParent, Size = new Size(1100, 780), MinimumSize = new Size(700, 500) };
+            detailsPanel.Dock = DockStyle.Fill;
+            window.Controls.Add(detailsPanel);
+            window.FormClosed += (_, _) =>
+            {
+                window.Controls.Remove(detailsPanel);
+                parent.Controls.Add(detailsPanel);
+                detailsPanel.Dock = DockStyle.Fill;
+                _personalCardWindowOpen = false;
+            };
+            window.Show(_mainViewOwner ?? this);
         }
 
         private Control DetachMainLayout()

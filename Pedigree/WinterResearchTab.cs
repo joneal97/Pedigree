@@ -59,9 +59,12 @@ internal sealed class WinterResearchTab
     private bool _updatingGraphNoteEditor;
     private Label? _statusLabel;
     private Label? _recordPositionLabel;
+    private Label? _recordActionPersonLabel;
     private Label? _matchScoreLabel;
     private CheckBox? _filterRecordsCheckBox;
     private Button? _autoAssignButton;
+    private Button? _attachRecordButton;
+    private Button? _detachRecordButton;
     private readonly List<Panel> _matchLights = new();
     private ResearchPerson? _selectedPerson;
     private string? _activeNoteId;
@@ -257,7 +260,7 @@ internal sealed class WinterResearchTab
         layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 42F));
         _selectedPersonLabel = new Label { Dock = DockStyle.Fill, Font = new Font("Segoe UI", 11F, FontStyle.Bold), TextAlign = ContentAlignment.MiddleLeft, Text = "Select a person" };
         _personDetails = new TextBox { Dock = DockStyle.Fill, Multiline = true, ReadOnly = true, ScrollBars = ScrollBars.Vertical, WordWrap = true, BackColor = Color.White };
-        var notesLabel = new Label { Dock = DockStyle.Fill, Text = "Saved notes (select one to edit or attach)", TextAlign = ContentAlignment.MiddleLeft };
+        var notesLabel = new Label { Dock = DockStyle.Fill, Text = "Saved notes (select one to edit or attach to a person)", TextAlign = ContentAlignment.MiddleLeft };
         _notesList = new ListBox { Dock = DockStyle.Fill, Font = new Font("Segoe UI", 9F), IntegralHeight = false };
         _noteEditor = new TextBox { Dock = DockStyle.Fill, Multiline = true, ScrollBars = ScrollBars.Vertical, WordWrap = true, PlaceholderText = "Write research notes here..." };
         _notesList.SelectedIndexChanged += (_, _) => LoadSelectedNote();
@@ -267,7 +270,7 @@ internal sealed class WinterResearchTab
         newNote.Click += (_, _) => StartNewNote();
         var saveNote = new Button { Text = "Save note", Width = 95, Height = 34 };
         saveNote.Click += (_, _) => SaveCurrentNote();
-        var attach = new Button { Text = "Attach to person", Width = 130, Height = 34 };
+        var attach = new Button { Text = "Attach note to person", Width = 175, Height = 34 };
         attach.Click += (_, _) => AttachSelectedNote();
         actions.Controls.Add(newNote);
         actions.Controls.Add(saveNote);
@@ -284,13 +287,12 @@ internal sealed class WinterResearchTab
     private Control BuildRecordsPanel()
     {
         var layout = new TableLayoutPanel { Dock = DockStyle.Fill, Padding = new Padding(8, 4, 0, 4), ColumnCount = 1, RowCount = 6 };
-        layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 36F));
         layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 38F));
-        layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 76F));
-        layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 180F));
+        layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 52F));
+        layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 40F));
+        layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 130F));
         layout.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
         layout.RowStyles.Add(new RowStyle(SizeType.Absolute, 40F));
-        var title = new Label { Dock = DockStyle.Fill, Font = new Font("Segoe UI", 11F, FontStyle.Bold), Text = "Tracker content · select a record to read its full JSON", TextAlign = ContentAlignment.MiddleLeft };
         var searchRow = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 2, RowCount = 1 };
         searchRow.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
         searchRow.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 190F));
@@ -311,19 +313,18 @@ internal sealed class WinterResearchTab
         searchRow.Controls.Add(_recordSearch, 0, 0);
         searchRow.Controls.Add(_filterRecordsCheckBox, 1, 0);
         _recordsList = new ListBox { Dock = DockStyle.Fill, Font = new Font("Segoe UI", 9F), IntegralHeight = false };
-        _recordsList.SelectedIndexChanged += (_, _) => { if (!_refreshingRecords) ShowSelectedRecord(true); };
+        _recordsList.SelectedIndexChanged += (_, _) =>
+        {
+            if (_refreshingRecords) return;
+            if (_recordsList.SelectedItem is RecordListItem) ShowSelectedRecord(true);
+            else UpdateRecordActions();
+        };
         _recordViewer = new TextBox { Dock = DockStyle.Fill, Multiline = true, ReadOnly = true, ScrollBars = ScrollBars.Both, WordWrap = false, Font = new Font("Consolas", 9F), BackColor = Color.White };
         var aiBox = new GroupBox { Dock = DockStyle.Fill, Text = "AI · match signal" };
         var aiLayout = new FlowLayoutPanel { Dock = DockStyle.Fill, FlowDirection = FlowDirection.LeftToRight, WrapContents = false, Padding = new Padding(6, 4, 0, 0), AutoScroll = true };
         _autoAssignButton = new Button { Text = "Auto-assign JSON", Width = 150, Height = 34, FlatStyle = FlatStyle.Flat };
         _autoAssignButton.Click += (_, _) => AutoAssignSelectedRecord();
-        var attachRecord = new Button { Text = "Attach to selected person", Width = 180, Height = 34 };
-        attachRecord.Click += (_, _) => AttachSelectedRecordToPerson();
-        var detachRecord = new Button { Text = "Detach from selected person", Width = 190, Height = 34 };
-        detachRecord.Click += (_, _) => DetachSelectedRecordFromPerson();
         aiLayout.Controls.Add(_autoAssignButton);
-        aiLayout.Controls.Add(attachRecord);
-        aiLayout.Controls.Add(detachRecord);
         for (int i = 0; i < MatchColors.Length; i++)
         {
             var light = new Panel
@@ -341,7 +342,35 @@ internal sealed class WinterResearchTab
         _matchScoreLabel = new Label { AutoSize = true, Padding = new Padding(5, 11, 0, 0), Text = "Match: 0/7" };
         aiLayout.Controls.Add(_matchScoreLabel);
         aiBox.Controls.Add(aiLayout);
+        var recordActions = new FlowLayoutPanel { Dock = DockStyle.Fill, FlowDirection = FlowDirection.LeftToRight, WrapContents = false, AutoScroll = true };
+        _recordActionPersonLabel = new Label { AutoSize = false, Width = 240, Height = 32, TextAlign = ContentAlignment.MiddleLeft, AutoEllipsis = true, Text = "Target: select a person" };
+        _attachRecordButton = new Button { Text = "Attach JSON record to person", Width = 225, Height = 32, Enabled = false };
+        _attachRecordButton.Click += (_, _) => AttachSelectedRecordToPerson();
+        _detachRecordButton = new Button { Text = "Undo JSON attachment", Width = 175, Height = 32, Enabled = false };
+        _detachRecordButton.Click += (_, _) => DetachSelectedRecordFromPerson();
+        recordActions.Controls.Add(_recordActionPersonLabel);
+        recordActions.Controls.Add(_attachRecordButton);
+        recordActions.Controls.Add(_detachRecordButton);
         var navigation = new FlowLayoutPanel { Dock = DockStyle.Fill, FlowDirection = FlowDirection.LeftToRight };
+        var openAiSignal = new Button { Text = "Open AI signal", Width = 145, Height = 32 };
+        openAiSignal.Click += (_, _) =>
+        {
+            openAiSignal.Enabled = false;
+            var aiWindow = new Form { Text = "Winter research · AI match signal", StartPosition = FormStartPosition.CenterParent, Size = new Size(1080, 180), MinimumSize = new Size(700, 150) };
+            layout.Controls.Remove(aiBox);
+            aiBox.Dock = DockStyle.Fill;
+            aiWindow.Controls.Add(aiBox);
+            aiWindow.FormClosing += (_, args) =>
+            {
+                aiWindow.Controls.Remove(aiBox);
+                layout.Controls.Add(aiBox, 0, 1);
+                aiBox.Dock = DockStyle.Fill;
+                openAiSignal.Enabled = true;
+                layout.PerformLayout();
+            };
+            aiWindow.Show(_owner);
+        };
+        navigation.Controls.Add(openAiSignal);
         var previous = new Button { Text = "◀ Previous", Width = 110, Height = 32 };
         previous.Click += (_, _) => MoveRecord(-1);
         var next = new Button { Text = "Next ▶", Width = 100, Height = 32 };
@@ -350,12 +379,13 @@ internal sealed class WinterResearchTab
         navigation.Controls.Add(previous);
         navigation.Controls.Add(next);
         navigation.Controls.Add(_recordPositionLabel);
-        layout.Controls.Add(title, 0, 0);
-        layout.Controls.Add(searchRow, 0, 1);
-        layout.Controls.Add(aiBox, 0, 2);
+        layout.Controls.Add(searchRow, 0, 0);
+        layout.Controls.Add(aiBox, 0, 1);
+        layout.Controls.Add(recordActions, 0, 2);
         layout.Controls.Add(_recordsList, 0, 3);
         layout.Controls.Add(_recordViewer, 0, 4);
         layout.Controls.Add(navigation, 0, 5);
+        UpdateRecordActions();
         return layout;
     }
 
@@ -393,14 +423,38 @@ internal sealed class WinterResearchTab
         profile.Controls.Add(identity, 0, 0);
         profile.Controls.Add(new Label { Dock = DockStyle.Fill, Text = "Family connections · select a linked name to open that person", Font = new Font("Segoe UI", 10F, FontStyle.Italic), TextAlign = ContentAlignment.MiddleLeft }, 0, 1);
         var family = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 1, RowCount = 5, BackColor = Color.FromArgb(246, 249, 253), Padding = new Padding(8) };
-        family.RowStyles.Add(new RowStyle(SizeType.Absolute, 96F));
+        family.RowStyles.Add(new RowStyle(SizeType.Absolute, 156F));
         family.RowStyles.Add(new RowStyle(SizeType.Absolute, 28F));
         family.RowStyles.Add(new RowStyle(SizeType.Absolute, 82F));
         family.RowStyles.Add(new RowStyle(SizeType.Absolute, 28F));
         family.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
         var parents = new GroupBox { Dock = DockStyle.Fill, Text = "Parents" };
+        var parentsLayout = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 1, RowCount = 2, Padding = new Padding(4) };
+        parentsLayout.RowStyles.Add(new RowStyle(SizeType.Absolute, 36F));
+        parentsLayout.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
         _graphParentsPanel = new FlowLayoutPanel { Dock = DockStyle.Fill, FlowDirection = FlowDirection.LeftToRight, WrapContents = true, Padding = new Padding(8, 0, 4, 4), AutoScroll = true };
-        parents.Controls.Add(_graphParentsPanel);
+        var openParents = new Button { Text = "Open parents in a larger window", Dock = DockStyle.Left, Width = 230, Height = 32 };
+        openParents.Click += (_, _) =>
+        {
+            openParents.Enabled = false;
+            if (_graphParentsPanel.Parent is not TableLayoutPanel parentsContent)
+                throw new InvalidOperationException("The parents panel is not available.");
+            var parentsWindow = new Form { Text = "Winter graphical · Parents", StartPosition = FormStartPosition.CenterParent, Size = new Size(1000, 600), MinimumSize = new Size(600, 400) };
+            parentsContent.Controls.Remove(_graphParentsPanel);
+            _graphParentsPanel.Dock = DockStyle.Fill;
+            parentsWindow.Controls.Add(_graphParentsPanel);
+            parentsWindow.FormClosed += (_, _) =>
+            {
+                parentsWindow.Controls.Remove(_graphParentsPanel);
+                parentsContent.Controls.Add(_graphParentsPanel, 0, 1);
+                _graphParentsPanel.Dock = DockStyle.Fill;
+                openParents.Enabled = true;
+            };
+            parentsWindow.Show(_owner);
+        };
+        parentsLayout.Controls.Add(openParents, 0, 0);
+        parentsLayout.Controls.Add(_graphParentsPanel, 0, 1);
+        parents.Controls.Add(parentsLayout);
         var personNode = new Panel { Dock = DockStyle.Fill, BackColor = Color.FromArgb(218, 232, 252), BorderStyle = BorderStyle.FixedSingle };
         personNode.Controls.Add(new Label { Name = "graphCentralNodeName", Dock = DockStyle.Fill, Font = new Font("Segoe UI", 13F, FontStyle.Bold), ForeColor = Color.FromArgb(41, 74, 122), Text = "Selected person", TextAlign = ContentAlignment.MiddleCenter });
         _graphMarriageTabs = new TabControl { Dock = DockStyle.Fill, Font = new Font("Segoe UI", 9F) };
@@ -1089,6 +1143,7 @@ internal sealed class WinterResearchTab
         _state.SelectedPersonKey = person.Key;
         _selectedPersonLabel!.Text = person.ToString();
         _personDetails!.Text = string.IsNullOrWhiteSpace(person.Details) ? person.Profile : person.Details + Environment.NewLine + Environment.NewLine + person.Profile;
+        UpdateRecordActions();
         RefreshNotesList();
         RefreshRecordsList();
         RefreshMatchIndicator();
@@ -1322,6 +1377,7 @@ internal sealed class WinterResearchTab
             RefreshMatchIndicator();
             if (!_loadingState) UpdateStatus(filterToPerson ? "No tracker records directly reference the selected person's name or TG." : "No tracker records match the search.");
         }
+        UpdateRecordActions();
     }
 
     private void ShowSelectedRecord(bool attemptAutomaticLink)
@@ -1332,6 +1388,7 @@ internal sealed class WinterResearchTab
         _recordViewer!.Text = record.Json;
         _recordPositionLabel!.Text = $"{_recordsList.SelectedIndex + 1} of {_recordsList.Items.Count} · {record.FileName}";
         if (attemptAutomaticLink && !_loadingState && TryAutoLink(record)) RefreshRecordsList();
+        UpdateRecordActions();
         RefreshMatchIndicator();
         RefreshGraphicalView();
         SchedulePersistence();
@@ -1347,7 +1404,7 @@ internal sealed class WinterResearchTab
         ResearchPerson? person = FindCertainPerson(item.Record, out string reason);
         if (person == null)
         {
-            UpdateStatus("No unique exact TG or source-profile name match was found. The AI lights only indicate similarity; no link was created.");
+            UpdateStatus("No unique exact TG or source-profile name match was found. No link was created; select a person and use Attach selected JSON for a manual link.");
             return;
         }
         RemoveSuppressedAutoLink(item.Record.FileName, person.Key);
@@ -1389,6 +1446,7 @@ internal sealed class WinterResearchTab
         AddRecordLink(item.Record, _selectedPerson, "Manually attached by the user.", GetMatchLevel(_selectedPerson, item.Record), false);
         RefreshRecordsList();
         RefreshGraphicalView();
+        UpdateRecordActions();
         SaveImmediately($"Manually attached {item.Record.FileName} to {_selectedPerson}.");
     }
 
@@ -1409,7 +1467,20 @@ internal sealed class WinterResearchTab
         AddSuppressedAutoLink(item.Record.FileName, _selectedPerson.Key);
         RefreshRecordsList();
         RefreshGraphicalView();
+        UpdateRecordActions();
         SaveImmediately($"Detached {item.Record.FileName} from {_selectedPerson}.");
+    }
+
+    private void UpdateRecordActions()
+    {
+        ResearchPerson? person = _selectedPerson;
+        RecordListItem? selectedItem = _recordsList?.SelectedItem as RecordListItem;
+        bool isLinked = person != null && selectedItem != null && _state.RecordLinks.Any(link =>
+            link.RecordFileName == selectedItem.Record.FileName && link.PersonKey == person.Key);
+        if (_recordActionPersonLabel != null)
+            _recordActionPersonLabel.Text = person == null ? "Target: select a person" : "Target: " + person;
+        if (_attachRecordButton != null) _attachRecordButton.Enabled = person != null && selectedItem != null && !isLinked;
+        if (_detachRecordButton != null) _detachRecordButton.Enabled = person != null && selectedItem != null && isLinked;
     }
 
     private void AddRecordLink(ResearchRecord record, ResearchPerson person, string reason, int matchLevel, bool autoAssigned)
