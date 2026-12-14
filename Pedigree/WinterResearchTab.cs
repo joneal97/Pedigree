@@ -45,6 +45,18 @@ internal sealed class WinterResearchTab
     private TextBox? _stateViewer;
     private TextBox? _snapshotViewer;
     private Label? _selectedPersonLabel;
+    private Label? _graphNameLabel;
+    private Label? _graphVitalDetailsLabel;
+    private Label? _graphSourceLabel;
+    private FlowLayoutPanel? _graphParentsPanel;
+    private TabControl? _graphMarriageTabs;
+    private ListBox? _graphNotesList;
+    private TextBox? _graphNoteEditor;
+    private string? _graphActiveNoteId;
+    private string? _graphDisplayedPersonKey;
+    private string? _graphContextKey;
+    private ResearchRecord? _graphProfileRecord;
+    private bool _updatingGraphNoteEditor;
     private Label? _statusLabel;
     private Label? _recordPositionLabel;
     private Label? _matchScoreLabel;
@@ -64,6 +76,7 @@ internal sealed class WinterResearchTab
         public List<SavedPerson> People { get; set; } = new();
         public List<SavedNote> Notes { get; set; } = new();
         public List<RecordPersonLink> RecordLinks { get; set; } = new();
+        public List<RecordPersonLink> SuppressedAutoLinks { get; set; } = new();
         public string? SelectedPersonKey { get; set; }
         public string? SelectedRecordFileName { get; set; }
         public string? SelectedNoteId { get; set; }
@@ -72,6 +85,8 @@ internal sealed class WinterResearchTab
         public bool FilterRecordsToSelectedPerson { get; set; }
         public string DraftNoteText { get; set; } = "";
         public string? DraftNotePersonKey { get; set; }
+        public Dictionary<string, string> GraphDraftNotes { get; set; } = new(StringComparer.Ordinal);
+        public Dictionary<string, string> GraphSelectedNoteIds { get; set; } = new(StringComparer.Ordinal);
     }
 
     private sealed class NotesMirror
@@ -96,6 +111,7 @@ internal sealed class WinterResearchTab
         public DateTimeOffset CreatedAt { get; set; } = DateTimeOffset.Now;
         public DateTimeOffset UpdatedAt { get; set; } = DateTimeOffset.Now;
         public List<string> PersonKeys { get; set; } = new();
+        public List<string> RecordFileNames { get; set; } = new();
     }
 
     private sealed class RecordPersonLink
@@ -165,8 +181,11 @@ internal sealed class WinterResearchTab
         researchTab.Controls.Add(workspace.BuildResearchView());
         var dataTab = new TabPage("Winter data") { BackColor = Color.White };
         dataTab.Controls.Add(workspace.BuildDataView());
+        var graphicalTab = new TabPage("Winter-graphical") { BackColor = Color.White };
+        graphicalTab.Controls.Add(workspace.BuildGraphicalView());
         tabs.TabPages.Add(researchTab);
         tabs.TabPages.Add(dataTab);
+        tabs.TabPages.Add(graphicalTab);
         workspace.LoadData();
     }
 
@@ -300,8 +319,11 @@ internal sealed class WinterResearchTab
         _autoAssignButton.Click += (_, _) => AutoAssignSelectedRecord();
         var attachRecord = new Button { Text = "Attach to selected person", Width = 180, Height = 34 };
         attachRecord.Click += (_, _) => AttachSelectedRecordToPerson();
+        var detachRecord = new Button { Text = "Detach from selected person", Width = 190, Height = 34 };
+        detachRecord.Click += (_, _) => DetachSelectedRecordFromPerson();
         aiLayout.Controls.Add(_autoAssignButton);
         aiLayout.Controls.Add(attachRecord);
+        aiLayout.Controls.Add(detachRecord);
         for (int i = 0; i < MatchColors.Length; i++)
         {
             var light = new Panel
@@ -335,6 +357,453 @@ internal sealed class WinterResearchTab
         layout.Controls.Add(_recordViewer, 0, 4);
         layout.Controls.Add(navigation, 0, 5);
         return layout;
+    }
+
+    private Control BuildGraphicalView()
+    {
+        var root = new TableLayoutPanel { Dock = DockStyle.Fill, Padding = new Padding(14), ColumnCount = 2, RowCount = 2 };
+        root.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 68F));
+        root.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 32F));
+        root.RowStyles.Add(new RowStyle(SizeType.Absolute, 48F));
+        root.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
+        var heading = new Label
+        {
+            Dock = DockStyle.Fill,
+            Font = new Font("Segoe UI", 15F, FontStyle.Bold),
+            ForeColor = Color.FromArgb(41, 74, 122),
+            Text = "Winter graphical · family profile",
+            TextAlign = ContentAlignment.MiddleLeft
+        };
+        var profile = new TableLayoutPanel { Dock = DockStyle.Fill, Padding = new Padding(6), ColumnCount = 1, RowCount = 3 };
+        profile.RowStyles.Add(new RowStyle(SizeType.Absolute, 125F));
+        profile.RowStyles.Add(new RowStyle(SizeType.Absolute, 34F));
+        profile.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
+        var identity = new GroupBox { Dock = DockStyle.Fill, Text = "Selected person" };
+        var identityLayout = new TableLayoutPanel { Dock = DockStyle.Fill, Padding = new Padding(8, 2, 8, 4), ColumnCount = 1, RowCount = 3 };
+        identityLayout.RowStyles.Add(new RowStyle(SizeType.Absolute, 34F));
+        identityLayout.RowStyles.Add(new RowStyle(SizeType.Absolute, 50F));
+        identityLayout.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
+        _graphNameLabel = new Label { Dock = DockStyle.Fill, Font = new Font("Segoe UI", 14F, FontStyle.Bold), ForeColor = Color.FromArgb(41, 74, 122), Text = "Select a person in Winter research", TextAlign = ContentAlignment.MiddleLeft };
+        _graphVitalDetailsLabel = new Label { Dock = DockStyle.Fill, Font = new Font("Segoe UI", 10F), Text = "Birth date · Birth place · Sex", TextAlign = ContentAlignment.MiddleLeft };
+        _graphSourceLabel = new Label { Dock = DockStyle.Fill, ForeColor = Color.FromArgb(45, 99, 164), Text = "Source profile will appear here", TextAlign = ContentAlignment.MiddleLeft, AutoEllipsis = true };
+        identityLayout.Controls.Add(_graphNameLabel, 0, 0);
+        identityLayout.Controls.Add(_graphVitalDetailsLabel, 0, 1);
+        identityLayout.Controls.Add(_graphSourceLabel, 0, 2);
+        identity.Controls.Add(identityLayout);
+        profile.Controls.Add(identity, 0, 0);
+        profile.Controls.Add(new Label { Dock = DockStyle.Fill, Text = "Family connections · select a linked name to open that person", Font = new Font("Segoe UI", 10F, FontStyle.Italic), TextAlign = ContentAlignment.MiddleLeft }, 0, 1);
+        var family = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 1, RowCount = 5, BackColor = Color.FromArgb(246, 249, 253), Padding = new Padding(8) };
+        family.RowStyles.Add(new RowStyle(SizeType.Absolute, 96F));
+        family.RowStyles.Add(new RowStyle(SizeType.Absolute, 28F));
+        family.RowStyles.Add(new RowStyle(SizeType.Absolute, 82F));
+        family.RowStyles.Add(new RowStyle(SizeType.Absolute, 28F));
+        family.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
+        var parents = new GroupBox { Dock = DockStyle.Fill, Text = "Parents" };
+        _graphParentsPanel = new FlowLayoutPanel { Dock = DockStyle.Fill, FlowDirection = FlowDirection.LeftToRight, WrapContents = true, Padding = new Padding(8, 0, 4, 4), AutoScroll = true };
+        parents.Controls.Add(_graphParentsPanel);
+        var personNode = new Panel { Dock = DockStyle.Fill, BackColor = Color.FromArgb(218, 232, 252), BorderStyle = BorderStyle.FixedSingle };
+        personNode.Controls.Add(new Label { Name = "graphCentralNodeName", Dock = DockStyle.Fill, Font = new Font("Segoe UI", 13F, FontStyle.Bold), ForeColor = Color.FromArgb(41, 74, 122), Text = "Selected person", TextAlign = ContentAlignment.MiddleCenter });
+        _graphMarriageTabs = new TabControl { Dock = DockStyle.Fill, Font = new Font("Segoe UI", 9F) };
+        family.Controls.Add(parents, 0, 0);
+        family.Controls.Add(new Label { Dock = DockStyle.Fill, Text = "▼", ForeColor = Color.FromArgb(87, 116, 153), Font = new Font("Segoe UI", 12F, FontStyle.Bold), TextAlign = ContentAlignment.MiddleCenter }, 0, 1);
+        family.Controls.Add(personNode, 0, 2);
+        family.Controls.Add(new Label { Dock = DockStyle.Fill, Text = "▼  spouse and children", ForeColor = Color.FromArgb(87, 116, 153), Font = new Font("Segoe UI", 9F, FontStyle.Bold), TextAlign = ContentAlignment.MiddleCenter }, 0, 3);
+        family.Controls.Add(_graphMarriageTabs, 0, 4);
+        profile.Controls.Add(family, 0, 2);
+
+        var notes = new TableLayoutPanel { Dock = DockStyle.Fill, Padding = new Padding(10, 6, 6, 6), ColumnCount = 1, RowCount = 5 };
+        notes.RowStyles.Add(new RowStyle(SizeType.Absolute, 38F));
+        notes.RowStyles.Add(new RowStyle(SizeType.Absolute, 220F));
+        notes.RowStyles.Add(new RowStyle(SizeType.Absolute, 34F));
+        notes.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
+        notes.RowStyles.Add(new RowStyle(SizeType.Absolute, 44F));
+        notes.Controls.Add(new Label { Dock = DockStyle.Fill, Font = new Font("Segoe UI", 11F, FontStyle.Bold), Text = "Notes for this person", TextAlign = ContentAlignment.MiddleLeft }, 0, 0);
+        _graphNotesList = new ListBox { Dock = DockStyle.Fill, Font = new Font("Segoe UI", 9F), IntegralHeight = false };
+        _graphNotesList.SelectedIndexChanged += (_, _) => LoadGraphNote();
+        notes.Controls.Add(_graphNotesList, 0, 1);
+        notes.Controls.Add(new Label { Dock = DockStyle.Fill, Text = "Notes are attached to the selected person and saved in winter-tab-state.json.", TextAlign = ContentAlignment.MiddleLeft }, 0, 2);
+        _graphNoteEditor = new TextBox { Dock = DockStyle.Fill, Multiline = true, ScrollBars = ScrollBars.Vertical, WordWrap = true, PlaceholderText = "Write notes about this person..." };
+        _graphNoteEditor.TextChanged += (_, _) => GraphNoteEditorChanged();
+        notes.Controls.Add(_graphNoteEditor, 0, 3);
+        var noteActions = new FlowLayoutPanel { Dock = DockStyle.Fill, FlowDirection = FlowDirection.LeftToRight };
+        var newGraphNote = new Button { Text = "New note", Width = 100, Height = 34 };
+        newGraphNote.Click += (_, _) => StartNewGraphNote();
+        var saveGraphNote = new Button { Text = "Save note", Width = 100, Height = 34 };
+        saveGraphNote.Click += (_, _) => SaveGraphNote();
+        noteActions.Controls.Add(newGraphNote);
+        noteActions.Controls.Add(saveGraphNote);
+        notes.Controls.Add(noteActions, 0, 4);
+        root.Controls.Add(heading, 0, 0);
+        root.SetColumnSpan(heading, 2);
+        root.Controls.Add(profile, 0, 1);
+        root.Controls.Add(notes, 1, 1);
+        return root;
+    }
+
+    private void RefreshGraphicalView()
+    {
+        if (_graphNameLabel == null || _graphMarriageTabs == null || _graphParentsPanel == null) return;
+        ResearchRecord? profileRecord = _selectedPerson == null ? null : FindObservationProfile(_selectedPerson);
+        string? contextKey = profileRecord == null
+            ? (_selectedPerson == null ? null : "person:" + _selectedPerson.Key)
+            : "record:" + profileRecord.FileName;
+        if (_graphContextKey != contextKey)
+        {
+            SaveGraphDraftForCurrentPerson();
+            _graphContextKey = contextKey;
+            _graphDisplayedPersonKey = _selectedPerson?.Key;
+            _graphActiveNoteId = null;
+        }
+        _graphProfileRecord = profileRecord;
+        _graphParentsPanel.Controls.Clear();
+        _graphMarriageTabs.TabPages.Clear();
+        if (_selectedPerson == null)
+        {
+            _graphNameLabel.Text = "Select a person in Winter research";
+            _graphVitalDetailsLabel!.Text = "Birth date · Birth place · Sex";
+            _graphSourceLabel!.Text = "Source profile will appear here";
+            _graphNotesList!.Items.Clear();
+            _updatingGraphNoteEditor = true;
+            _graphNoteEditor!.Clear();
+            _updatingGraphNoteEditor = false;
+            return;
+        }
+
+        ResearchPerson selectedPerson = _selectedPerson;
+        _graphNameLabel.Text = selectedPerson.ToString();
+        var centralNode = _graphParentsPanel.Parent?.Parent?.Controls.Find("graphCentralNodeName", true).FirstOrDefault() as Label;
+        if (centralNode != null) centralNode.Text = selectedPerson.Name;
+
+        if (profileRecord == null)
+        {
+            _graphVitalDetailsLabel!.Text = string.IsNullOrWhiteSpace(selectedPerson.Details) ? "No matching observation profile is linked yet." : selectedPerson.Details;
+            _graphSourceLabel!.Text = "No observation source URL is available for this person.";
+            AddFamilyNode(_graphParentsPanel, "No linked parent profile", "Attach a matching observation record in Winter research to show family connections.", false, null);
+            AddMarriageTab("Family", null, null, Array.Empty<string>());
+        }
+        else
+        {
+            using JsonDocument document = JsonDocument.Parse(profileRecord.Json);
+            JsonElement root = document.RootElement;
+            JsonElement person = root.TryGetProperty("person", out JsonElement personElement) ? personElement : default;
+            JsonElement fields = person.ValueKind == JsonValueKind.Object && person.TryGetProperty("fields", out JsonElement fieldsElement) ? fieldsElement : default;
+            string birthDate = GetField(fields, "Birth Date", "Birth year");
+            string birthPlace = GetField(fields, "Birth place");
+            string sex = GetField(fields, "Sex");
+            var vitalDetails = new List<string>();
+            if (!string.IsNullOrWhiteSpace(birthDate)) vitalDetails.Add("Birth: " + birthDate);
+            if (!string.IsNullOrWhiteSpace(birthPlace)) vitalDetails.Add("Place: " + birthPlace);
+            if (!string.IsNullOrWhiteSpace(sex)) vitalDetails.Add("Sex: " + sex);
+            _graphVitalDetailsLabel!.Text = vitalDetails.Count == 0 ? (string.IsNullOrWhiteSpace(selectedPerson.Details) ? "No birth or vital details in the linked source." : selectedPerson.Details) : string.Join("    ·    ", vitalDetails);
+            string source = person.ValueKind == JsonValueKind.Object ? GetString(person, "source") : "";
+            if (string.IsNullOrWhiteSpace(source) && person.ValueKind == JsonValueKind.Object) source = GetString(person, "source_url");
+            _graphSourceLabel!.Text = string.IsNullOrWhiteSpace(source) ? "Source: " + profileRecord.FileName : "Source: " + source;
+            _graphSourceLabel.Tag = source;
+            _graphSourceLabel.Cursor = string.IsNullOrWhiteSpace(source) ? Cursors.Default : Cursors.Hand;
+            _graphSourceLabel.Click -= OpenGraphSource;
+            _graphSourceLabel.Click += OpenGraphSource;
+            BuildParents(person, fields);
+            BuildMarriageTabs(person, fields);
+        }
+        RefreshGraphNotes();
+    }
+
+    private ResearchRecord? FindObservationProfile(ResearchPerson person)
+    {
+        if (_state.SelectedRecordFileName != null)
+        {
+            ResearchRecord? selected = _records.FirstOrDefault(record => record.FileName == _state.SelectedRecordFileName);
+            if (selected != null && !IsAutoLinkSuppressed(selected.FileName, person.Key) && IsObservationForPerson(selected, person)) return selected;
+        }
+        foreach (RecordPersonLink link in _state.RecordLinks.Where(link => link.PersonKey == person.Key))
+        {
+            ResearchRecord? linked = _records.FirstOrDefault(record => record.FileName == link.RecordFileName);
+            if (linked != null && IsObservationForPerson(linked, person)) return linked;
+        }
+        return _records.FirstOrDefault(record => !IsAutoLinkSuppressed(record.FileName, person.Key) && IsObservationForPerson(record, person));
+    }
+
+    private static bool IsObservationForPerson(ResearchRecord record, ResearchPerson person)
+    {
+        using JsonDocument document = JsonDocument.Parse(record.Json);
+        JsonElement root = document.RootElement;
+        if (!string.Equals(GetString(root, "kind"), "observation", StringComparison.OrdinalIgnoreCase) ||
+            !root.TryGetProperty("person", out JsonElement profile) || profile.ValueKind != JsonValueKind.Object) return false;
+        return person.MatchesName(GetString(profile, "name"));
+    }
+
+    private static string GetField(JsonElement fields, params string[] names)
+    {
+        if (fields.ValueKind != JsonValueKind.Object) return "";
+        foreach (string name in names)
+            if (fields.TryGetProperty(name, out JsonElement value) && !string.IsNullOrWhiteSpace(GetElementString(value))) return GetElementString(value);
+        return "";
+    }
+
+    private void BuildParents(JsonElement person, JsonElement fields)
+    {
+        var parents = new List<(string Name, string Role)>();
+        if (person.TryGetProperty("supplemental", out JsonElement supplemental) &&
+            supplemental.TryGetProperty("parent_profiles", out JsonElement parentProfiles) && parentProfiles.ValueKind == JsonValueKind.Array)
+        {
+            foreach (JsonElement parent in parentProfiles.EnumerateArray())
+            {
+                string name = GetString(parent, "name");
+                if (!string.IsNullOrWhiteSpace(name)) parents.Add((name, GetString(parent, "sex")));
+            }
+        }
+        if (parents.Count == 0)
+        {
+            string father = GetField(fields, "name of father", "Father", "Father's name");
+            string mother = GetField(fields, "name of mother", "Mother", "Mother's name");
+            if (father.Length > 0) parents.Add((father, "Father"));
+            if (mother.Length > 0) parents.Add((mother, "Mother"));
+        }
+        if (parents.Count == 0)
+        {
+            AddFamilyNode(_graphParentsPanel!, "No parent names in this profile", "", false, null);
+            return;
+        }
+        foreach ((string name, string role) in parents.DistinctBy(parent => parent.Name, StringComparer.OrdinalIgnoreCase))
+            AddFamilyNode(_graphParentsPanel!, name, string.IsNullOrWhiteSpace(role) ? "Parent" : role, true, name);
+    }
+
+    private void BuildMarriageTabs(JsonElement person, JsonElement fields)
+    {
+        if (person.TryGetProperty("marriages", out JsonElement marriages) && marriages.ValueKind == JsonValueKind.Array && marriages.GetArrayLength() > 0)
+        {
+            int index = 0;
+            foreach (JsonElement marriage in marriages.EnumerateArray())
+            {
+                string spouse = GetString(marriage, "spouse");
+                string date = GetString(marriage, "date");
+                string place = GetString(marriage, "place");
+                var children = new List<string>();
+                if (marriage.TryGetProperty("children", out JsonElement childArray) && childArray.ValueKind == JsonValueKind.Array)
+                    foreach (JsonElement child in childArray.EnumerateArray()) AddChildName(children, GetElementString(child));
+                if (marriage.TryGetProperty("child_profiles", out JsonElement childProfiles) && childProfiles.ValueKind == JsonValueKind.Array)
+                    foreach (JsonElement child in childProfiles.EnumerateArray())
+                        AddChildName(children, child.ValueKind == JsonValueKind.Object ? GetString(child, "name") : GetElementString(child));
+                AddMarriageTab(string.IsNullOrWhiteSpace(spouse) ? $"Marriage {++index}" : spouse, spouse, (date, place), children);
+            }
+        }
+        else
+        {
+            string spouseNames = GetField(fields, "name of spouse", "Spouse");
+            string date = GetField(fields, "date of marriage", "Date of marriage");
+            string place = GetField(fields, "place of marriage", "Place of marriage");
+            string childrenValue = GetField(fields, "name of child", "Children");
+            string[] children = childrenValue.Split('|', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
+            string[] spouses = spouseNames.Split('|', StringSplitOptions.RemoveEmptyEntries | StringSplitOptions.TrimEntries);
+            if (spouses.Length == 0) AddMarriageTab("Family", null, (date, place), children);
+            else foreach (string spouse in spouses) AddMarriageTab(spouse, spouse, (date, place), children);
+        }
+    }
+
+    private static void AddChildName(List<string> names, string name)
+    {
+        if (!string.IsNullOrWhiteSpace(name) && !names.Contains(name.Trim(), StringComparer.OrdinalIgnoreCase)) names.Add(name.Trim());
+    }
+
+    private void AddMarriageTab(string tabName, string? spouse, (string Date, string Place)? datePlace, IReadOnlyList<string> children)
+    {
+        var page = new TabPage(tabName.Length > 28 ? tabName[..28] : tabName) { Padding = new Padding(8) };
+        var contents = new FlowLayoutPanel { Dock = DockStyle.Fill, FlowDirection = FlowDirection.TopDown, WrapContents = false, AutoScroll = true };
+        if (!string.IsNullOrWhiteSpace(spouse)) AddFamilyNode(contents, spouse, "Spouse", true, spouse);
+        if (datePlace.HasValue)
+        {
+            string dateText = string.IsNullOrWhiteSpace(datePlace.Value.Date) ? "Marriage date not specified" : "Marriage: " + datePlace.Value.Date;
+            if (!string.IsNullOrWhiteSpace(datePlace.Value.Place)) dateText += " · " + datePlace.Value.Place;
+            contents.Controls.Add(new Label { AutoSize = true, Text = dateText, Padding = new Padding(4, 6, 4, 6) });
+        }
+        var childrenPanel = new FlowLayoutPanel { AutoSize = true, MaximumSize = new Size(800, 0), FlowDirection = FlowDirection.LeftToRight, WrapContents = true };
+        if (children.Count == 0) childrenPanel.Controls.Add(new Label { AutoSize = true, Text = "No children listed in this marriage profile." });
+        else foreach (string child in children) AddFamilyNode(childrenPanel, child, "Child", true, child);
+        var childGroup = new GroupBox { AutoSize = true, AutoSizeMode = AutoSizeMode.GrowAndShrink, Text = "Children", Padding = new Padding(8) };
+        childGroup.Controls.Add(childrenPanel);
+        contents.Controls.Add(childGroup);
+        page.Controls.Add(contents);
+        _graphMarriageTabs!.TabPages.Add(page);
+    }
+
+    private void AddFamilyNode(FlowLayoutPanel parent, string name, string relationship, bool link, string? personName)
+    {
+        var node = new Panel { AutoSize = true, MinimumSize = new Size(175, 54), MaximumSize = new Size(330, 100), Margin = new Padding(6), Padding = new Padding(8), BorderStyle = BorderStyle.FixedSingle, BackColor = Color.White };
+        var layout = new TableLayoutPanel { AutoSize = true, ColumnCount = 1, RowCount = 2, Dock = DockStyle.Fill };
+        layout.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+        layout.RowStyles.Add(new RowStyle(SizeType.AutoSize));
+        if (link && personName != null)
+        {
+            var nameLink = new LinkLabel { AutoSize = true, Text = name, Font = new Font("Segoe UI", 10F, FontStyle.Bold), LinkColor = Color.FromArgb(37, 91, 158), MaximumSize = new Size(290, 0) };
+            nameLink.Click += (_, _) => NavigateToRelative(personName);
+            layout.Controls.Add(nameLink, 0, 0);
+        }
+        else layout.Controls.Add(new Label { AutoSize = true, Text = name, Font = new Font("Segoe UI", 10F, FontStyle.Bold), MaximumSize = new Size(290, 0) }, 0, 0);
+        if (!string.IsNullOrWhiteSpace(relationship)) layout.Controls.Add(new Label { AutoSize = true, Text = relationship, ForeColor = Color.DimGray, Font = new Font("Segoe UI", 8F) }, 0, 1);
+        node.Controls.Add(layout);
+        parent.Controls.Add(node);
+    }
+
+    private void NavigateToRelative(string name)
+    {
+        ResearchPerson[] matches = _people.Where(person => person.MatchesName(name)).DistinctBy(person => person.Key).ToArray();
+        if (matches.Length != 1)
+        {
+            UpdateStatus(matches.Length == 0 ? $"{name} is linked in the source but is not in the people catalog." : $"More than one catalog person matches {name}; select them from the people list.");
+            return;
+        }
+        _peopleSearch!.Clear();
+        _selectedPerson = matches[0];
+        RefreshPeopleList();
+        _peopleList!.SelectedItem = matches[0];
+        SchedulePersistence();
+    }
+
+    private void OpenGraphSource(object? sender, EventArgs e)
+    {
+        if (_graphSourceLabel?.Tag is not string source || !Uri.TryCreate(source, UriKind.Absolute, out Uri? uri) ||
+            (uri.Scheme != Uri.UriSchemeHttps && uri.Scheme != Uri.UriSchemeHttp)) return;
+        try
+        {
+            System.Diagnostics.Process.Start(new System.Diagnostics.ProcessStartInfo(uri.AbsoluteUri) { UseShellExecute = true });
+        }
+        catch (System.ComponentModel.Win32Exception ex)
+        {
+            UpdateStatus("Could not open source profile: " + ex.Message);
+        }
+    }
+
+    private void RefreshGraphNotes()
+    {
+        if (_graphNotesList == null || _graphNoteEditor == null) return;
+        _graphNotesList.BeginUpdate();
+        _graphNotesList.Items.Clear();
+        if (_selectedPerson == null)
+        {
+            _graphNotesList.EndUpdate();
+            return;
+        }
+        IEnumerable<SavedNote> personNotes = _state.Notes.Where(note =>
+            note.PersonKeys.Contains(_selectedPerson.Key, StringComparer.Ordinal) &&
+            (_graphProfileRecord == null
+                ? note.RecordFileNames.Count == 0
+                : note.RecordFileNames.Contains(_graphProfileRecord.FileName, StringComparer.Ordinal)));
+        foreach (SavedNote note in personNotes.OrderByDescending(note => note.UpdatedAt))
+        {
+            string firstLine = note.Text.Split(new[] { '\r', '\n' }, StringSplitOptions.RemoveEmptyEntries).FirstOrDefault() ?? "(empty note)";
+            _graphNotesList.Items.Add(new NoteListItem(note.Id, firstLine.Length > 80 ? firstLine[..80] + "…" : firstLine));
+        }
+        _graphNotesList.EndUpdate();
+        string contextKey = _graphContextKey ?? "person:" + _selectedPerson.Key;
+        string? noteId = _state.GraphSelectedNoteIds.TryGetValue(contextKey, out string? selectedNote) ? selectedNote : null;
+        int selectedIndex = -1;
+        if (noteId != null)
+            for (int i = 0; i < _graphNotesList.Items.Count; i++)
+                if (((NoteListItem)_graphNotesList.Items[i]!).Id == noteId) { selectedIndex = i; break; }
+        if (selectedIndex < 0 && _graphNotesList.Items.Count > 0) selectedIndex = 0;
+        if (selectedIndex >= 0)
+        {
+            _graphNotesList.SelectedIndex = selectedIndex;
+            LoadGraphNote();
+        }
+        else
+        {
+            _graphActiveNoteId = null;
+            _updatingGraphNoteEditor = true;
+            _graphNoteEditor.Text = _state.GraphDraftNotes.TryGetValue(contextKey, out string? draft) ? draft : "";
+            _updatingGraphNoteEditor = false;
+        }
+    }
+
+    private void LoadGraphNote()
+    {
+        if (_selectedPerson == null || _graphNotesList?.SelectedItem is not NoteListItem item) return;
+        SavedNote? note = _state.Notes.FirstOrDefault(candidate => candidate.Id == item.Id);
+        if (note == null) return;
+        _graphActiveNoteId = note.Id;
+        _state.GraphSelectedNoteIds[_graphContextKey ?? "person:" + _selectedPerson.Key] = note.Id;
+        _updatingGraphNoteEditor = true;
+        _graphNoteEditor!.Text = note.Text;
+        _updatingGraphNoteEditor = false;
+        SchedulePersistence();
+    }
+
+    private void GraphNoteEditorChanged()
+    {
+        if (_updatingGraphNoteEditor || _selectedPerson == null || _graphNoteEditor == null) return;
+        string contextKey = _graphContextKey ?? "person:" + _selectedPerson.Key;
+        if (_graphActiveNoteId == null)
+        {
+            _state.GraphDraftNotes[contextKey] = _graphNoteEditor.Text;
+        }
+        else
+        {
+            SavedNote? note = _state.Notes.FirstOrDefault(candidate => candidate.Id == _graphActiveNoteId);
+            if (note != null)
+            {
+                note.Text = _graphNoteEditor.Text;
+                note.UpdatedAt = DateTimeOffset.Now;
+            }
+        }
+        SchedulePersistence();
+        RefreshNotesList();
+    }
+
+    private void StartNewGraphNote()
+    {
+        if (_selectedPerson == null)
+        {
+            ShowMessage("Select a person before writing a graphical-profile note.", "Winter-graphical");
+            return;
+        }
+        string contextKey = _graphContextKey ?? "person:" + _selectedPerson.Key;
+        _graphActiveNoteId = null;
+        _state.GraphSelectedNoteIds.Remove(contextKey);
+        _state.GraphDraftNotes[contextKey] = "";
+        _graphNotesList!.ClearSelected();
+        _updatingGraphNoteEditor = true;
+        _graphNoteEditor!.Clear();
+        _updatingGraphNoteEditor = false;
+        _graphNoteEditor.Focus();
+        SchedulePersistence();
+    }
+
+    private void SaveGraphNote()
+    {
+        if (_selectedPerson == null)
+        {
+            ShowMessage("Select a person before saving a graphical-profile note.", "Winter-graphical");
+            return;
+        }
+        if (string.IsNullOrWhiteSpace(_graphNoteEditor!.Text))
+        {
+            ShowMessage("Enter some note text before saving.", "Winter-graphical");
+            return;
+        }
+        SavedNote? note = _graphActiveNoteId == null ? null : _state.Notes.FirstOrDefault(candidate => candidate.Id == _graphActiveNoteId);
+        if (note == null)
+        {
+            note = new SavedNote();
+            _state.Notes.Add(note);
+            _graphActiveNoteId = note.Id;
+        }
+        note.Text = _graphNoteEditor.Text;
+        note.UpdatedAt = DateTimeOffset.Now;
+        if (!note.PersonKeys.Contains(_selectedPerson.Key, StringComparer.Ordinal)) note.PersonKeys.Add(_selectedPerson.Key);
+        if (_graphProfileRecord != null && !note.RecordFileNames.Contains(_graphProfileRecord.FileName, StringComparer.Ordinal))
+            note.RecordFileNames.Add(_graphProfileRecord.FileName);
+        string contextKey = _graphContextKey ?? "person:" + _selectedPerson.Key;
+        _state.GraphSelectedNoteIds[contextKey] = note.Id;
+        _state.GraphDraftNotes.Remove(contextKey);
+        SaveImmediately($"Saved graphical note for {_selectedPerson}.");
+        RefreshGraphNotes();
+        RefreshNotesList();
+    }
+
+    private void SaveGraphDraftForCurrentPerson()
+    {
+        if (_graphDisplayedPersonKey == null || _graphContextKey == null || _graphNoteEditor == null || _updatingGraphNoteEditor) return;
+        if (_graphActiveNoteId == null) _state.GraphDraftNotes[_graphContextKey] = _graphNoteEditor.Text;
     }
 
     private Control BuildDataView()
@@ -488,11 +957,17 @@ internal sealed class WinterResearchTab
         }
         if (_state.Schema != 1 || _state.People == null || _state.Notes == null || _state.RecordLinks == null)
             throw new InvalidDataException("winter-tab-state.json has an unsupported or invalid format.");
+        _state.SuppressedAutoLinks ??= new List<RecordPersonLink>();
+        _state.GraphDraftNotes ??= new Dictionary<string, string>(StringComparer.Ordinal);
+        _state.GraphSelectedNoteIds ??= new Dictionary<string, string>(StringComparer.Ordinal);
         foreach (SavedPerson person in _state.People)
             if (string.IsNullOrWhiteSpace(person.Key) || string.IsNullOrWhiteSpace(person.Name))
                 throw new InvalidDataException("Winter state contains a person without a name or key.");
         foreach (SavedNote note in _state.Notes)
+        {
             if (note.PersonKeys == null) throw new InvalidDataException("Winter state contains a note with an invalid person attachment list.");
+            note.RecordFileNames ??= new List<string>();
+        }
     }
 
     private void LoadManualPeople()
@@ -525,7 +1000,7 @@ internal sealed class WinterResearchTab
         foreach (ResearchRecord record in _records)
         {
             ResearchPerson? match = FindCertainPerson(record, out string reason);
-            if (match != null) AddRecordLink(record, match, reason, 7, true);
+            if (match != null && !IsAutoLinkSuppressed(record.FileName, match.Key)) AddRecordLink(record, match, reason, 7, true);
         }
     }
 
@@ -617,6 +1092,7 @@ internal sealed class WinterResearchTab
         RefreshNotesList();
         RefreshRecordsList();
         RefreshMatchIndicator();
+        RefreshGraphicalView();
         SchedulePersistence();
     }
 
@@ -857,6 +1333,7 @@ internal sealed class WinterResearchTab
         _recordPositionLabel!.Text = $"{_recordsList.SelectedIndex + 1} of {_recordsList.Items.Count} · {record.FileName}";
         if (attemptAutomaticLink && !_loadingState && TryAutoLink(record)) RefreshRecordsList();
         RefreshMatchIndicator();
+        RefreshGraphicalView();
         SchedulePersistence();
     }
 
@@ -873,6 +1350,7 @@ internal sealed class WinterResearchTab
             UpdateStatus("No unique exact TG or source-profile name match was found. The AI lights only indicate similarity; no link was created.");
             return;
         }
+        RemoveSuppressedAutoLink(item.Record.FileName, person.Key);
         AddRecordLink(item.Record, person, reason, 7, true);
         _selectedPerson = person;
         _state.SelectedPersonKey = person.Key;
@@ -880,13 +1358,15 @@ internal sealed class WinterResearchTab
         RefreshPeopleList();
         _peopleList!.SelectedItem = person;
         RefreshRecordsList();
+        RefreshGraphicalView();
         SaveImmediately($"Auto-assigned {item.Record.FileName} to {person} using an exact, unique match.");
     }
 
     private bool TryAutoLink(ResearchRecord record)
     {
         ResearchPerson? person = FindCertainPerson(record, out string reason);
-        if (person == null || _state.RecordLinks.Any(link => link.RecordFileName == record.FileName && link.PersonKey == person.Key)) return false;
+        if (person == null || IsAutoLinkSuppressed(record.FileName, person.Key) ||
+            _state.RecordLinks.Any(link => link.RecordFileName == record.FileName && link.PersonKey == person.Key)) return false;
         AddRecordLink(record, person, reason, 7, true);
         UpdateStatus($"Automatically linked {record.FileName} to {person}: {reason}");
         SchedulePersistence();
@@ -905,9 +1385,31 @@ internal sealed class WinterResearchTab
             UpdateStatus("That JSON record is already linked to " + _selectedPerson);
             return;
         }
+        RemoveSuppressedAutoLink(item.Record.FileName, _selectedPerson.Key);
         AddRecordLink(item.Record, _selectedPerson, "Manually attached by the user.", GetMatchLevel(_selectedPerson, item.Record), false);
         RefreshRecordsList();
+        RefreshGraphicalView();
         SaveImmediately($"Manually attached {item.Record.FileName} to {_selectedPerson}.");
+    }
+
+    private void DetachSelectedRecordFromPerson()
+    {
+        if (_selectedPerson == null || _recordsList?.SelectedItem is not RecordListItem item)
+        {
+            ShowMessage("Select a person and a JSON record before detaching.", "Winter research");
+            return;
+        }
+        int removed = _state.RecordLinks.RemoveAll(link =>
+            link.RecordFileName == item.Record.FileName && link.PersonKey == _selectedPerson.Key);
+        if (removed == 0)
+        {
+            UpdateStatus("The selected JSON record is not attached to " + _selectedPerson + ".");
+            return;
+        }
+        AddSuppressedAutoLink(item.Record.FileName, _selectedPerson.Key);
+        RefreshRecordsList();
+        RefreshGraphicalView();
+        SaveImmediately($"Detached {item.Record.FileName} from {_selectedPerson}.");
     }
 
     private void AddRecordLink(ResearchRecord record, ResearchPerson person, string reason, int matchLevel, bool autoAssigned)
@@ -923,6 +1425,18 @@ internal sealed class WinterResearchTab
             LinkedAt = DateTimeOffset.Now
         });
     }
+
+    private bool IsAutoLinkSuppressed(string fileName, string personKey) =>
+        _state.SuppressedAutoLinks.Any(link => link.RecordFileName == fileName && link.PersonKey == personKey);
+
+    private void AddSuppressedAutoLink(string fileName, string personKey)
+    {
+        if (!IsAutoLinkSuppressed(fileName, personKey))
+            _state.SuppressedAutoLinks.Add(new RecordPersonLink { RecordFileName = fileName, PersonKey = personKey, Reason = "Detached by user." });
+    }
+
+    private void RemoveSuppressedAutoLink(string fileName, string personKey) =>
+        _state.SuppressedAutoLinks.RemoveAll(link => link.RecordFileName == fileName && link.PersonKey == personKey);
 
     private void RefreshMatchIndicator()
     {
