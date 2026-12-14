@@ -1,0 +1,2701 @@
+{
+    "schema":  1,
+    "title":  "Sharable historical genealogy profiles",
+    "publicSharingStatus":  "SHARABLE - prepared for a public website; source-reported historical data",
+    "selectionCriteria":  "Included only when the genealogy tracker explicitly reports birth-year evidence before 1900 and has no conflicting reported birth year of 1900 or later.",
+    "reviewNote":  "Names and dates are transcribed from tracker records and have not been independently verified. Review before publication.",
+    "sourceFiles":  [
+                        "tg_registry.json",
+                        "event-*.json observation profiles"
+                    ],
+    "personCount":  149,
+    "people":  [
+                   {
+                       "name":  "Nancy Jane Wilhite",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "15 November 1818",
+                                                 "birthYear":  1818,
+                                                 "birthPlace":  "Kentucky, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1818",
+                                                 "birthYear":  1818,
+                                                 "birthPlace":  "Kentucky, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Mercy Caroline Loveland",
+                       "tg":  "TG663974",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "08 Oct 1811 Delaware, Ohio, United States",
+                                                 "birthYear":  1811,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "8 October 1811",
+                                                 "birthYear":  1811,
+                                                 "birthPlace":  "Delaware, Ohio, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1811",
+                                                 "birthYear":  1811,
+                                                 "birthPlace":  "Delaware, Ohio, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Knudt Christian Johannsen I",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "22 July 1763",
+                                                 "birthYear":  1763,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1763",
+                                                 "birthYear":  1763,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Sarah M Craven",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "11 June 1804",
+                                                 "birthYear":  1804,
+                                                 "birthPlace":  "Randolph, North Carolina, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1804",
+                                                 "birthYear":  1804,
+                                                 "birthPlace":  "Randolph, North Carolina, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Hulda A Sylvah",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1811",
+                                                 "birthYear":  1811,
+                                                 "birthPlace":  "Pennsylvania, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Riley Sansom",
+                       "tg":  "TG563953",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "10 Feb 1831 pike county kentucky",
+                                                 "birthYear":  1831,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Ica Foster Rice",
+                       "tg":  "TG893959",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "1805 Charlotteville Twp, Norfolk co., Canada",
+                                                 "birthYear":  1805,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "William John Ludwig Sclorf",
+                       "tg":  "TG916000",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "21JUL1867 Pomerania, Prussia",
+                                                 "birthYear":  1867,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "James N Elliott",
+                       "tg":  "TG654890",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "12 Oct 1855 Center Twp Butler County, Pennsylvania",
+                                                 "birthYear":  1855,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Thomas S. Bowman",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "February 1863",
+                                                 "birthYear":  1863,
+                                                 "birthPlace":  "Morgan, Indiana, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1863",
+                                                 "birthYear":  1863,
+                                                 "birthPlace":  "Morgan, Indiana, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Aaron Lorenzo Lambert",
+                       "tg":  "TG684510",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "13 Oct 1830 ,Randolph, North Carolina, United States",
+                                                 "birthYear":  1830,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "13 October 1830",
+                                                 "birthYear":  1830,
+                                                 "birthPlace":  "Randolph, North Carolina, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1830",
+                                                 "birthYear":  1830,
+                                                 "birthPlace":  "Randolph, North Carolina, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "James McAvoy",
+                       "tg":  "TG891052",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "17 Mar 1833 Ireland",
+                                                 "birthYear":  1833,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "March 1830",
+                                                 "birthYear":  1830,
+                                                 "birthPlace":  "Ireland"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1830",
+                                                 "birthYear":  1830,
+                                                 "birthPlace":  "Ireland"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Sarah Parsons",
+                       "tg":  "TG500791",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "9 Aug 1821 Kentucky",
+                                                 "birthYear":  1821,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "9 Aug 1821",
+                                                 "birthYear":  1821,
+                                                 "birthPlace":  "Kentucky"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1821",
+                                                 "birthYear":  1821,
+                                                 "birthPlace":  "Kentucky"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Henry Clark Shapley",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "10 April 1846",
+                                                 "birthYear":  1846,
+                                                 "birthPlace":  "Battle Creek, Calhoun, Michigan, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1846",
+                                                 "birthYear":  1846,
+                                                 "birthPlace":  "Battle Creek, Calhoun, Michigan, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Ruannah Hamilton",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "27 July 1827",
+                                                 "birthYear":  1827,
+                                                 "birthPlace":  "Gnadenhutten, Tuscarawas, Ohio, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1827",
+                                                 "birthYear":  1827,
+                                                 "birthPlace":  "Gnadenhutten, Tuscarawas, Ohio, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Amelia Kiehlbauch",
+                       "tg":  "TG472690",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "12 Jan 1880 Tyndall, Bon Homme, South Dakota, United States",
+                                                 "birthYear":  1880,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "12 Jan 1880",
+                                                 "birthYear":  1880,
+                                                 "birthPlace":  "Clear Lake Homestead, So. Dakota"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1880",
+                                                 "birthYear":  1880,
+                                                 "birthPlace":  "Clear Lake Homestead, So. Dakota"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Sarah Ann McAvoy",
+                       "tg":  "TG932996",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "abt 1797 Newry, Ireland",
+                                                 "birthYear":  1797,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "April 1863",
+                                                 "birthYear":  1863,
+                                                 "birthPlace":  "England, United Kingdom"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1863",
+                                                 "birthYear":  1863,
+                                                 "birthPlace":  "England, United Kingdom"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Adaline A Holderman",
+                       "tg":  "TG356814",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "24 Apr 1835 Marion County, Ohio, USA",
+                                                 "birthYear":  1835,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Mary Elizabeth Rice",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "February 1849",
+                                                 "birthYear":  1849,
+                                                 "birthPlace":  "Iowa, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1849",
+                                                 "birthYear":  1849,
+                                                 "birthPlace":  "Iowa, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "William Riley Maynard",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "13 Dec 1878",
+                                                 "birthYear":  1878,
+                                                 "birthPlace":  "Dassel, Meeker, Minnesota"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1878",
+                                                 "birthYear":  1878,
+                                                 "birthPlace":  "Dassel, Meeker, Minnesota"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Sarah \u0027Sally\u0027 M Craven",
+                       "tg":  "TG866463",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "1809 Randolph, North Carolina, United States",
+                                                 "birthYear":  1809,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Levi Colburn Hillman",
+                       "tg":  "TG415161",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "25 Jan 1822 Conway, Franklin, Massachusetts, USA",
+                                                 "birthYear":  1822,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "25 Jan 1822",
+                                                 "birthYear":  1822,
+                                                 "birthPlace":  "Franklin, New London, Connecticut, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1822",
+                                                 "birthYear":  1822,
+                                                 "birthPlace":  "Franklin, New London, Connecticut, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "John McCabe",
+                       "tg":  "TG628417",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "9 Feb 1896 Allegheny County Pittsburgh PA",
+                                                 "birthYear":  1896,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "9 February 1896",
+                                                 "birthYear":  1896,
+                                                 "birthPlace":  "Pennsylvania, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1896",
+                                                 "birthYear":  1896,
+                                                 "birthPlace":  "Pennsylvania, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "John Isaac Smith",
+                       "tg":  "TG917384",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "18 Feb 1821 Pittsburgh, Allegheny, Pennsylvania",
+                                                 "birthYear":  1821,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "18 February 1821",
+                                                 "birthYear":  1821,
+                                                 "birthPlace":  "Pittsburg, Pennsylvania, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1821",
+                                                 "birthYear":  1821,
+                                                 "birthPlace":  "Pittsburg, Pennsylvania, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Jacob Holderman",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "13 December 1808",
+                                                 "birthYear":  1808,
+                                                 "birthPlace":  "Ross, Ohio, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1808",
+                                                 "birthYear":  1808,
+                                                 "birthPlace":  "Ross, Ohio, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Robert McQuiston",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1777",
+                                                 "birthYear":  1777,
+                                                 "birthPlace":  "Tobermore, County Londonderry, Ireland"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "George Maynard",
+                       "tg":  "TG859743",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "27 Aug 1852 Prestonsburg, Floyd Co, Kentucky, USA",
+                                                 "birthYear":  1852,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "27 August 1852",
+                                                 "birthYear":  1852,
+                                                 "birthPlace":  "Pike, Kentucky, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1852",
+                                                 "birthYear":  1852,
+                                                 "birthPlace":  "Pike, Kentucky, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Josef Kiehlbauch",
+                       "tg":  "TG274361",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "1 Jan 1850 Neuberg, Russia",
+                                                 "birthYear":  1850,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "22 Jan 1826",
+                                                 "birthYear":  1826,
+                                                 "birthPlace":  "Neuburg, Odessa, Odessa, Ukraine, Soviet Union"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1826",
+                                                 "birthYear":  1826,
+                                                 "birthPlace":  "Neuburg, Odessa, Odessa, Ukraine, Soviet Union"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Margaret Rose Sansom",
+                       "tg":  "TG502168",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "11 FEB 1859 Logan Co, KY (Wynne Co, West Virginia)",
+                                                 "birthYear":  1859,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "11 February 1859",
+                                                 "birthYear":  1859,
+                                                 "birthPlace":  "Logan, West Virginia, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1859",
+                                                 "birthYear":  1859,
+                                                 "birthPlace":  "Logan, West Virginia, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Nancy Jan Wilhite",
+                       "tg":  "TG999320",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "Abt. 1819 Kentucky, USA",
+                                                 "birthYear":  1819,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Knudt Christian Johannsen II",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "7 August 1802",
+                                                 "birthYear":  1802,
+                                                 "birthPlace":  "Nordfriesland, Schleswig-Holstein, Germany"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1802",
+                                                 "birthYear":  1802,
+                                                 "birthPlace":  "Nordfriesland, Schleswig-Holstein, Germany"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Mary Martha Shumaker",
+                       "tg":  "TG215839",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "2 Apr 1837 Eminence, Morgan County, Indiana, USA",
+                                                 "birthYear":  1837,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "2 April 1837",
+                                                 "birthYear":  1837,
+                                                 "birthPlace":  "Eminence, Morgan, Indiana, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1837",
+                                                 "birthYear":  1837,
+                                                 "birthPlace":  "Eminence, Morgan, Indiana, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Thomas S Bowman",
+                       "tg":  "TG962430",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "Feb 1863 Eminence, Morgan, Indiana, USA",
+                                                 "birthYear":  1863,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "John Wilson Brown",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "15 October 1817",
+                                                 "birthYear":  1817,
+                                                 "birthPlace":  "Oldham, Kentucky, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1817",
+                                                 "birthYear":  1817,
+                                                 "birthPlace":  "Oldham, Kentucky, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "William Smith",
+                       "tg":  "TG257997",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "1790-12-11 Metal Township, Franklin County, Pennsylvania",
+                                                 "birthYear":  1790,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Robert R Hedtke",
+                       "tg":  "TG903148",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "18 Jan 1876 Sibley, Minnesota",
+                                                 "birthYear":  1876,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Keziah Bair",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1810",
+                                                 "birthYear":  1810,
+                                                 "birthPlace":  "Stark, Ohio, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "William L Schlorff",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1867",
+                                                 "birthYear":  1867,
+                                                 "birthPlace":  "Tondern, Tondern, Schleswig-Holstein, Prussia, Germany"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Mary Marinda Shelly",
+                       "tg":  "TG759722",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "1830 Connecticut",
+                                                 "birthYear":  1830,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "29 September 1829",
+                                                 "birthYear":  1829,
+                                                 "birthPlace":  "Hartford, Hartford, Connecticut"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1829",
+                                                 "birthYear":  1829,
+                                                 "birthPlace":  "Hartford, Hartford, Connecticut"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "John W Brown",
+                       "tg":  "TG718808",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "15 Oct 1817 Kentucky, USA",
+                                                 "birthYear":  1817,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Archie T Smith",
+                       "tg":  "TG713289",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "21 Sept., 1894 Greeley, Weld Co. Colorado, USA",
+                                                 "birthYear":  1894,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "21 September 1894",
+                                                 "birthYear":  1894,
+                                                 "birthPlace":  "Greeley, Weld, Colorado, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1894",
+                                                 "birthYear":  1894,
+                                                 "birthPlace":  "Greeley, Weld, Colorado, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Joseph W Stafford",
+                       "tg":  "TG217558",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "1804 New York",
+                                                 "birthYear":  1804,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Gael Agnes Hillman",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "21 September 1884",
+                                                 "birthYear":  1884,
+                                                 "birthPlace":  "Cannon Falls, Goodhue, Minnesota, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1884",
+                                                 "birthYear":  1884,
+                                                 "birthPlace":  "Cannon Falls, Goodhue, Minnesota, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Frederika Regkukel",
+                       "tg":  "TG178840",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "1800 Attlisberg, Waldshut, Baden-Wuerttemberg, Germany",
+                                                 "birthYear":  1800,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Lydia Dement",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1769",
+                                                 "birthYear":  1769,
+                                                 "birthPlace":  "Brownsville, Fayette, Pennsylvania, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "John Elliott",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "November 1793",
+                                                 "birthYear":  1793,
+                                                 "birthPlace":  "Indiana Territory, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1793",
+                                                 "birthYear":  1793,
+                                                 "birthPlace":  "Indiana Territory, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "David C Platt",
+                       "tg":  "TG158342",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "16 May 1823 Berne, Clinton, New York, United States",
+                                                 "birthYear":  1823,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "16 May 1823",
+                                                 "birthYear":  1823,
+                                                 "birthPlace":  "Berne, Clinton, New York, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1823",
+                                                 "birthYear":  1823,
+                                                 "birthPlace":  "Berne, Clinton, New York, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Mary Thorpe",
+                       "tg":  "TG295740",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "27 January 1863 Pennsylvania",
+                                                 "birthYear":  1863,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "27 January 1863",
+                                                 "birthYear":  1863,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1863",
+                                                 "birthYear":  1863,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Lorenz Hinrichsen",
+                       "tg":  "TG702543",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "29 July 1804",
+                                                 "birthYear":  1804,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "29 Jul 1804",
+                                                 "birthYear":  1804,
+                                                 "birthPlace":  "Isle of Fohr, Denmark"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1804",
+                                                 "birthYear":  1804,
+                                                 "birthPlace":  "Isle of Fohr, Denmark"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Albert Franklin Smith",
+                       "tg":  "TG839162",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "15 Mar., 1862 Mattoon, Coles Co., Illinois, USA",
+                                                 "birthYear":  1862,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "15 March 1867",
+                                                 "birthYear":  1867,
+                                                 "birthPlace":  "Moultrie, Illinois, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1867",
+                                                 "birthYear":  1867,
+                                                 "birthPlace":  "Moultrie, Illinois, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Gail Agnes Hillman",
+                       "tg":  "TG286753",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "21 Sep 1884 Cannon Falls, Goodhue, Minnesota",
+                                                 "birthYear":  1884,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Olive Gertrude Stafford",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "30 April 1876",
+                                                 "birthYear":  1876,
+                                                 "birthPlace":  "Calamus, Dodge, Wisconsin, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1876",
+                                                 "birthYear":  1876,
+                                                 "birthPlace":  "Calamus, Dodge, Wisconsin, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Johanna Knoepfle",
+                       "tg":  "TG171824",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "25 Jul 1824 Alexanderhilf, Grossliebental District, Odessa, Russia",
+                                                 "birthYear":  1824,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "James Elliott",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "Apr 1817 Somerset County, Pennsylvania, USA",
+                                                 "birthYear":  1817,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "April 1817",
+                                                 "birthYear":  1817,
+                                                 "birthPlace":  "Center Township, Butler, Pennsylvania, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1817",
+                                                 "birthYear":  1817,
+                                                 "birthPlace":  "Center Township, Butler, Pennsylvania, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Joseph Sr Kiehlbauch",
+                       "tg":  "TG453802",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "22 Jan 1826 Neuberg, Cherson Prov, New Odessa, Russia",
+                                                 "birthYear":  1826,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Patrick Henry Shapley",
+                       "tg":  "TG491628",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "10 APR 1846 Emmett, Calhoun, Michigan",
+                                                 "birthYear":  1846,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Margaret Scott",
+                       "tg":  "TG771250",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "10 Feb 1793 Mercer, Franklin Co., Pennsylvania, United States",
+                                                 "birthYear":  1793,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Alice Waite",
+                       "tg":  "TG907216",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "27 November 1840 Lorain, Lorain, Ohio",
+                                                 "birthYear":  1840,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "27 November 1840",
+                                                 "birthYear":  1840,
+                                                 "birthPlace":  "Ohio, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1840",
+                                                 "birthYear":  1840,
+                                                 "birthPlace":  "Ohio, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Mary Jane Sumner",
+                       "tg":  "TG333041",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "1839 Pennsylvania",
+                                                 "birthYear":  1839,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1839",
+                                                 "birthYear":  1839,
+                                                 "birthPlace":  "Pennsylvania"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Florentine Henriette Hedtke",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "31 July 1828",
+                                                 "birthYear":  1828,
+                                                 "birthPlace":  "Alt Paleschken, Berent, WestpreuÃŸen, PreuÃŸen, Deutschland"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1828",
+                                                 "birthYear":  1828,
+                                                 "birthPlace":  "Alt Paleschken, Berent, WestpreuÃŸen, PreuÃŸen, Deutschland"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "James Pricket",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1795",
+                                                 "birthYear":  1795,
+                                                 "birthPlace":  "Of,,Champaign,Ohio"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Rose Ann Prickett",
+                       "tg":  "TG501784",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "30 Jul 1869 Braceville, Grundy County, Illinois, USA",
+                                                 "birthYear":  1869,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Johann Jacob Friedrich Huber",
+                       "tg":  "TG895038",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "11 Jan 1804 Attlisberg, Waldshut, Baden-WÃ¼rttemberg, Germany",
+                                                 "birthYear":  1804,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "11 January 1804",
+                                                 "birthYear":  1804,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1804",
+                                                 "birthYear":  1804,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "William Mark Stafford",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "10 Dec 1838",
+                                                 "birthYear":  1838,
+                                                 "birthPlace":  "Canada West, Ontario, Canada"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1838",
+                                                 "birthYear":  1838,
+                                                 "birthPlace":  "Canada West, Ontario, Canada"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Tabitha Ann Brown",
+                       "tg":  "TG370924",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "10 Aug 1838 Hall, Morgan, Indiana, United States",
+                                                 "birthYear":  1838,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "10 August 1838",
+                                                 "birthYear":  1838,
+                                                 "birthPlace":  "Hall, Gregg Township, Morgan, Indiana, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1838",
+                                                 "birthYear":  1838,
+                                                 "birthPlace":  "Hall, Gregg Township, Morgan, Indiana, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "James Nelson Elliott",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "October 1855",
+                                                 "birthYear":  1855,
+                                                 "birthPlace":  "Pennsylvania, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1855",
+                                                 "birthYear":  1855,
+                                                 "birthPlace":  "Pennsylvania, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "John Riley Sansom III",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1812",
+                                                 "birthYear":  1812,
+                                                 "birthPlace":  "Cabell, Virginia, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Thomas Jefferson Shumaker",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "20 April 1797",
+                                                 "birthYear":  1797,
+                                                 "birthPlace":  "Washington, Kentucky, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1797",
+                                                 "birthYear":  1797,
+                                                 "birthPlace":  "Washington, Kentucky, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Sara Elizabeth Marlow",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "February 1799",
+                                                 "birthYear":  1799,
+                                                 "birthPlace":  "Prince George\u0027s, Maryland, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1799",
+                                                 "birthYear":  1799,
+                                                 "birthPlace":  "Prince George\u0027s, Maryland, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "William Shapley",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "ABT 1798/9 Granville, Washington, New York",
+                                                 "birthYear":  1798,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "September 1798",
+                                                 "birthYear":  1798,
+                                                 "birthPlace":  "Granville, Washington, New York, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1798",
+                                                 "birthYear":  1798,
+                                                 "birthPlace":  "Granville, Washington, New York, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "James Prickett",
+                       "tg":  "TG124971",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "ABT 1795 Champaign County, Illinois",
+                                                 "birthYear":  1795,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "George W Bowman Jr",
+                       "tg":  "TG587699",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "Oct 1787 Lincoln County, North Carolina, United States of America",
+                                                 "birthYear":  1787,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Abel Bowman",
+                       "tg":  "TG940672",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "25 Dec 1830 Lincoln County, North Carolina, USA",
+                                                 "birthYear":  1830,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1836",
+                                                 "birthYear":  1836,
+                                                 "birthPlace":  "North Carolina, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "William H Scott",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "26 November 1765",
+                                                 "birthYear":  1765,
+                                                 "birthPlace":  "Chester, Pennsylvania, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1765",
+                                                 "birthYear":  1765,
+                                                 "birthPlace":  "Chester, Pennsylvania, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Florentine Henriette Florence Hedtke",
+                       "tg":  "TG413360",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "31 Jul 1828 Neu or Alt Paleschken, Berent, Danzig, West Prussia",
+                                                 "birthYear":  1828,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Sarah Cline",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "20 July 1836",
+                                                 "birthYear":  1836,
+                                                 "birthPlace":  "Logan, Virginia, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1836",
+                                                 "birthYear":  1836,
+                                                 "birthPlace":  "Logan, Virginia, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Thomas Cleophas Hamilton",
+                       "tg":  "TG407091",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "1 Feb 1784 Lincoln County, North Carolina, USA",
+                                                 "birthYear":  1784,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1 February 1784",
+                                                 "birthYear":  1784,
+                                                 "birthPlace":  "Lincoln, North Carolina, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1784",
+                                                 "birthYear":  1784,
+                                                 "birthPlace":  "Lincoln, North Carolina, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Christian Johannsen",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "14 May 1735",
+                                                 "birthYear":  1735,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1735",
+                                                 "birthYear":  1735,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Margaret Jane Boudin",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "24 October 1824",
+                                                 "birthYear":  1824,
+                                                 "birthPlace":  "Summit Township, Butler, Pennsylvania, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1824",
+                                                 "birthYear":  1824,
+                                                 "birthPlace":  "Summit Township, Butler, Pennsylvania, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Susannah \"Susan\" Bacon",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "about 1802",
+                                                 "birthYear":  1802,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1802",
+                                                 "birthYear":  1802,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Mary Catherine Eisenhauer",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "13 February 1798",
+                                                 "birthYear":  1798,
+                                                 "birthPlace":  "Lincoln, North Carolina, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1798",
+                                                 "birthYear":  1798,
+                                                 "birthPlace":  "Lincoln, North Carolina, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Ira Foster Rice",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1805",
+                                                 "birthYear":  1805,
+                                                 "birthPlace":  "Charlotteville, Norfolk, Ontario, Canada"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Kezia Bair",
+                       "tg":  "TG275416",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "1810 Pennsylvania",
+                                                 "birthYear":  1810,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Charles McQuiston",
+                       "tg":  "TG804631",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "25MAR1850 Butler County, Pennsylvania",
+                                                 "birthYear":  1850,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "23 November 1813",
+                                                 "birthYear":  1813,
+                                                 "birthPlace":  "Butler, Butler, Pennsylvania, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1813",
+                                                 "birthYear":  1813,
+                                                 "birthPlace":  "Butler, Butler, Pennsylvania, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Susannah Clark Bacon",
+                       "tg":  "TG733873",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "20 August 1790 Randolph, Orange, Vermont, USA",
+                                                 "birthYear":  1790,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Lucy Ann Kreidler",
+                       "tg":  "TG863497",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "15 Feb 1795 Maryland, United States",
+                                                 "birthYear":  1795,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Mary Johannsen",
+                       "tg":  "TG324786",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "28 Nov 1868 Tondern, Schleswig-Holstein, Deutschland",
+                                                 "birthYear":  1868,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1869",
+                                                 "birthYear":  1869,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Elena M Johannsen",
+                       "tg":  "TG654173",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "24 June 1836",
+                                                 "birthYear":  1836,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Agnes Maria Platt",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "27 April 1857",
+                                                 "birthYear":  1857,
+                                                 "birthPlace":  "Palmyra, Jefferson, Wisconsin, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1857",
+                                                 "birthYear":  1857,
+                                                 "birthPlace":  "Palmyra, Jefferson, Wisconsin, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Barbara Beck",
+                       "tg":  "TG835097",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "22 Jan 1850 Lustdorf, Russia",
+                                                 "birthYear":  1850,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "22 January 1850",
+                                                 "birthYear":  1850,
+                                                 "birthPlace":  "Lustdorf, Odessa, Odessa, Russia"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1850",
+                                                 "birthYear":  1850,
+                                                 "birthPlace":  "Lustdorf, Odessa, Odessa, Russia"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Charles McQuistion",
+                       "tg":  "TG972783",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "23 Nov 1813 Butler, Pennsylvania, United States",
+                                                 "birthYear":  1813,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "25 March 1850",
+                                                 "birthYear":  1850,
+                                                 "birthPlace":  "Butler, Pennsylvania, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1850",
+                                                 "birthYear":  1850,
+                                                 "birthPlace":  "Butler, Pennsylvania, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Johannsen",
+                       "tg":  "TG323932",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "25 September 1833",
+                                                 "birthYear":  1833,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Hulda Sylvah",
+                       "tg":  "TG406771",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "1811 Pennsylvania, United States",
+                                                 "birthYear":  1811,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Polly Myrtle Bowman",
+                       "tg":  "TG856134",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "18 May 1887 Morgan County, Indiana, USA",
+                                                 "birthYear":  1887,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Frederick Earnest Hillman",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "21 August 1857",
+                                                 "birthYear":  1857,
+                                                 "birthPlace":  "Minnesota, USA"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1857",
+                                                 "birthYear":  1857,
+                                                 "birthPlace":  "Minnesota, USA"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Roluf Nanning Johannsen",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "25 September 1833",
+                                                 "birthYear":  1833,
+                                                 "birthPlace":  "Oldsum-Klintum, FÃ¸r, Slesvig, Denmark"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1833",
+                                                 "birthYear":  1833,
+                                                 "birthPlace":  "Oldsum-Klintum, FÃ¸r, Slesvig, Denmark"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Rebecca Grannis",
+                       "tg":  "TG168177",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "26 Mar 1819 Massachusetts",
+                                                 "birthYear":  1819,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "26 March 1819",
+                                                 "birthYear":  1819,
+                                                 "birthPlace":  "Pennsylvania, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1819",
+                                                 "birthYear":  1819,
+                                                 "birthPlace":  "Pennsylvania, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Adeline Amanda Holderman",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "24 April 1835",
+                                                 "birthYear":  1835,
+                                                 "birthPlace":  "Marion, Ohio, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1835",
+                                                 "birthYear":  1835,
+                                                 "birthPlace":  "Marion, Ohio, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "William Thorpe",
+                       "tg":  "TG594126",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "abt 1826 New Jersey",
+                                                 "birthYear":  1826,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1826",
+                                                 "birthYear":  1826,
+                                                 "birthPlace":  "New Jersey, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Polly \"Myrtle\" Bowman",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "18 May 1887",
+                                                 "birthYear":  1887,
+                                                 "birthPlace":  "Morgan, Indiana, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1887",
+                                                 "birthYear":  1887,
+                                                 "birthPlace":  "Morgan, Indiana, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Sophia Margaretha Hinrichsen",
+                       "tg":  "TG404787",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "25 December 1809",
+                                                 "birthYear":  1809,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Barton Waite",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1792",
+                                                 "birthYear":  1792,
+                                                 "birthPlace":  "Elizabethtown, Essex, New York, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Ann McGowan",
+                       "tg":  "TG724442",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "Abt. 1822 County Down, Ireland",
+                                                 "birthYear":  1822,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1822",
+                                                 "birthYear":  1822,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Olive G Stafford",
+                       "tg":  "TG759401",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "30 Apr 1876 Calamus, Wisconsin",
+                                                 "birthYear":  1876,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "August Ferdinand Hedtke",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "23 August 1847",
+                                                 "birthYear":  1847,
+                                                 "birthPlace":  "Alt Paleschken, Berent, West Prussia, Prussia, Germany"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1847",
+                                                 "birthYear":  1847,
+                                                 "birthPlace":  "Alt Paleschken, Berent, West Prussia, Prussia, Germany"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Sarah McAvoy",
+                       "tg":  "TG918273",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "13 Apr 1862 Derwent Street, Cockermouth, Cumberland, England",
+                                                 "birthYear":  1862,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Henry Ira Lambert",
+                       "tg":  "TG780558",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "24 MAY 1796 North Carolina, United States",
+                                                 "birthYear":  1796,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1798",
+                                                 "birthYear":  1798,
+                                                 "birthPlace":  "Randdolph North Carolina, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Rosamund Sloan",
+                       "tg":  "TG540918",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "1838 Ireland",
+                                                 "birthYear":  1838,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Clarissa Gridley",
+                       "tg":  "TG193860",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "ABT 1804 New York",
+                                                 "birthYear":  1804,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1805",
+                                                 "birthYear":  1805,
+                                                 "birthPlace":  "Virgil, Cortland, New York, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Miranda Mc Lean",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "2 March 1817",
+                                                 "birthYear":  1817,
+                                                 "birthPlace":  "Albugh, Grand Isle, Vermont, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1817",
+                                                 "birthYear":  1817,
+                                                 "birthPlace":  "Albugh, Grand Isle, Vermont, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Constantin Beck",
+                       "tg":  "TG268612",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "16 May 1812 Wuerttemberg, Germany",
+                                                 "birthYear":  1812,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Thomas J Shoemake",
+                       "tg":  "TG413298",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "20 Apr 1797 Washington County, Kentucky, USA",
+                                                 "birthYear":  1797,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Barbara Meyers",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1811",
+                                                 "birthYear":  1811,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Sarah Sally Kline",
+                       "tg":  "TG208743",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "20 Jul 1836 Glen Alum , Logan, Virginia/West Virginia",
+                                                 "birthYear":  1836,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Elizabeth McQuistion",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "7 January 1887",
+                                                 "birthYear":  1887,
+                                                 "birthPlace":  "Butler, Pennsylvania, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1887",
+                                                 "birthYear":  1887,
+                                                 "birthPlace":  "Butler, Pennsylvania, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Elena Margaretha Hinrichsen",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "24 June 1836",
+                                                 "birthYear":  1836,
+                                                 "birthPlace":  "Nieblum, Tondern, Schleswig-Holstein, Prussia, Germany"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1836",
+                                                 "birthYear":  1836,
+                                                 "birthPlace":  "Nieblum, Tondern, Schleswig-Holstein, Prussia, Germany"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Sarah Elizabeth Marlow",
+                       "tg":  "TG122353",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "Feb 1799 , Prince George\u0027s, Maryland, USA",
+                                                 "birthYear":  1799,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "John Sloan",
+                       "tg":  "TG857477",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "May 1820 County Down, Ireland",
+                                                 "birthYear":  1820,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1 May 1820",
+                                                 "birthYear":  1820,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1820",
+                                                 "birthYear":  1820,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Elizabeth McQuiston",
+                       "tg":  "TG270541",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "7 Jan 1887 Pennsylvania",
+                                                 "birthYear":  1887,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Joseph W. Stafford",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1804",
+                                                 "birthYear":  1804,
+                                                 "birthPlace":  "New York, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Mary Catherine Eisenhower",
+                       "tg":  "TG296993",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "13 Feb 1798 Lincoln, North Carolina, United States",
+                                                 "birthYear":  1798,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Margaret Elliott",
+                       "tg":  "TG182976",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "Oct 1824 Venango Co, PA",
+                                                 "birthYear":  1824,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Rose Sloan",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1841",
+                                                 "birthYear":  1841,
+                                                 "birthPlace":  "Ireland"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Barbara Maier/Beck",
+                       "tg":  "TG513452",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "18 May 1811",
+                                                 "birthYear":  1811,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Johann E Hedtke",
+                       "tg":  "TG842378",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "5 Dec 1819 West Prussia",
+                                                 "birthYear":  1819,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "22 Dec 1819",
+                                                 "birthYear":  1819,
+                                                 "birthPlace":  "Alt Paleschken, Berent, West Prussia, Prussia, Germany"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1819",
+                                                 "birthYear":  1819,
+                                                 "birthPlace":  "Alt Paleschken, Berent, West Prussia, Prussia, Germany"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Johanna Knopfle",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "24 Jul 1824",
+                                                 "birthYear":  1824,
+                                                 "birthPlace":  "Alexanderhilf, Oberanderkelf, Russia"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1824",
+                                                 "birthYear":  1824,
+                                                 "birthPlace":  "Alexanderhilf, Oberanderkelf, Russia"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Charles Prickett",
+                       "tg":  "TG728195",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "16 Oct 1829 Apakesha Grove, Champaign, Ohio, USA",
+                                                 "birthYear":  1829,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "16 October 1829",
+                                                 "birthYear":  1829,
+                                                 "birthPlace":  "Champaign, Ohio, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1829",
+                                                 "birthYear":  1829,
+                                                 "birthPlace":  "Champaign, Ohio, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Sophia Margaretha Knuttel Hinrichsen",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "25 December 1809",
+                                                 "birthYear":  1809,
+                                                 "birthPlace":  "Nieblum, FÃ¶hr, Nordfriesland, Schleswig-Holstein, Germany"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1809",
+                                                 "birthYear":  1809,
+                                                 "birthPlace":  "Nieblum, FÃ¶hr, Nordfriesland, Schleswig-Holstein, Germany"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Patrick McAvoy",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1811",
+                                                 "birthYear":  1811,
+                                                 "birthPlace":  "Ireland"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "John McAvoy",
+                       "tg":  "TG151970",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "abt 1797 Ireland",
+                                                 "birthYear":  1797,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "James McCabe",
+                       "tg":  "TG654147",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "About 1840 Ireland",
+                                                 "birthYear":  1840,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Joseph Kiehlbauch jr.",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1 Jan 1850",
+                                                 "birthYear":  1850,
+                                                 "birthPlace":  "Neuberg, New Odessa, Russia"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1850",
+                                                 "birthYear":  1850,
+                                                 "birthPlace":  "Neuberg, New Odessa, Russia"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Ruanna Hamilton",
+                       "tg":  "TG463829",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "27 Jul 1827 Gnadenhutten, Tuscarawas, Ohio, USA",
+                                                 "birthYear":  1827,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Nancy Jane Lambert",
+                       "tg":  "TG348671",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "8 Jun 1864 Morgan County, Indiana, USA",
+                                                 "birthYear":  1864,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "8 June 1864",
+                                                 "birthYear":  1864,
+                                                 "birthPlace":  "Morgan, Indiana, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1864",
+                                                 "birthYear":  1864,
+                                                 "birthPlace":  "Morgan, Indiana, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Fred Ernest Hillman",
+                       "tg":  "TG796320",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "21 Aug 1857 Minnesota, USA",
+                                                 "birthYear":  1857,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "William Maynard",
+                       "tg":  "TG564843",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "18 May 1830 Pike County, Kentucky, United States of America",
+                                                 "birthYear":  1830,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "18 May 1830",
+                                                 "birthYear":  1830,
+                                                 "birthPlace":  "Pike County, Kentucky, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1830",
+                                                 "birthYear":  1830,
+                                                 "birthPlace":  "Pike County, Kentucky, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Edward Mccabe",
+                       "tg":  "TG307645",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "Mar1861 Scotland",
+                                                 "birthYear":  1861,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "March 1861",
+                                                 "birthYear":  1861,
+                                                 "birthPlace":  "Scotland, United Kingdom"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1861",
+                                                 "birthYear":  1861,
+                                                 "birthPlace":  "Scotland, United Kingdom"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "William Ira â€œWillâ€ Shapley",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "11 September 1871",
+                                                 "birthYear":  1871,
+                                                 "birthPlace":  "Minnesota, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1871",
+                                                 "birthYear":  1871,
+                                                 "birthPlace":  "Minnesota, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Robert Richard Hedtke",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "18 Jan 1876",
+                                                 "birthYear":  1876,
+                                                 "birthPlace":  "Arlington, Sibley, Minnesota, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1876",
+                                                 "birthYear":  1876,
+                                                 "birthPlace":  "Arlington, Sibley, Minnesota, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "George Bowman",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "October 1787",
+                                                 "birthYear":  1787,
+                                                 "birthPlace":  "Lincoln, North Carolina, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1787",
+                                                 "birthYear":  1787,
+                                                 "birthPlace":  "Lincoln, North Carolina, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Miranda McLane",
+                       "tg":  "TG112471",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "12 Mar 1817 Alburgh, Grand Isle, Vermont, United States",
+                                                 "birthYear":  1817,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "William R Maynard",
+                       "tg":  "TG715094",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry birth_date fact",
+                                                 "birthDate":  "13 Dec 1878",
+                                                 "birthYear":  1878,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "TG registry birth_date fact",
+                                                 "birthDate":  "1878",
+                                                 "birthYear":  1878,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "TG registry birth_date fact",
+                                                 "birthDate":  "1880",
+                                                 "birthYear":  1880,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "13 Dec 1878 Dassel, Meeker Co., Minnesota",
+                                                 "birthYear":  1878,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Mary",
+                       "tg":  "TG812186",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "Abt 1844 Ireland",
+                                                 "birthYear":  1844,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Rosa Ann \"Rosie\" Prickett",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "30 July 1869",
+                                                 "birthYear":  1869,
+                                                 "birthPlace":  "Braceville, Grundy, Illinois, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1869",
+                                                 "birthYear":  1869,
+                                                 "birthPlace":  "Braceville, Grundy, Illinois, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Rebecca Wisham",
+                       "tg":  "TG408693",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "25 Aug 1799 Gloucester County, New Jersey, USA",
+                                                 "birthYear":  1799,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "25 August 1799",
+                                                 "birthYear":  1799,
+                                                 "birthPlace":  "Gloucester, New Jersey, United States"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1799",
+                                                 "birthYear":  1799,
+                                                 "birthPlace":  "Gloucester, New Jersey, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Barton J Waite",
+                       "tg":  "TG740772",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "1792 New York, United States",
+                                                 "birthYear":  1792,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Mary Rice",
+                       "tg":  "TG762503",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "Feb 1849 Wisconsin, USA",
+                                                 "birthYear":  1849,
+                                                 "birthPlace":  ""
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Jemima Blunk",
+                       "tg":  "TG394660",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "TG registry original details",
+                                                 "birthDate":  "Nov 1802 Harrison, Indiana, USA",
+                                                 "birthYear":  1802,
+                                                 "birthPlace":  ""
+                                             },
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "1802",
+                                                 "birthYear":  1802,
+                                                 "birthPlace":  "Harrison, Indiana, United States"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   },
+                   {
+                       "name":  "Maria Caroline Johannsen",
+                       "tg":  "",
+                       "birthEvidence":  [
+                                             {
+                                                 "source":  "Observation profile",
+                                                 "birthDate":  "28 November 1868",
+                                                 "birthYear":  1868,
+                                                 "birthPlace":  "Nieblum, FÃ¶hr, Tondern, Schleswig-Holstein, Prussia, Germany"
+                                             },
+                                             {
+                                                 "source":  "Observation profile birth year",
+                                                 "birthDate":  "1868",
+                                                 "birthYear":  1868,
+                                                 "birthPlace":  "Nieblum, FÃ¶hr, Tondern, Schleswig-Holstein, Prussia, Germany"
+                                             }
+                                         ],
+                       "publicSharingStatus":  "SHARABLE - historical person; source-reported birth before 1900"
+                   }
+               ]
+}
