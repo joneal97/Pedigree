@@ -204,6 +204,9 @@ internal sealed class WinterResearchTab
         root.RowStyles.Add(new RowStyle(SizeType.Absolute, 40F));
         root.RowStyles.Add(new RowStyle(SizeType.Percent, 100F));
         root.RowStyles.Add(new RowStyle(SizeType.Absolute, 28F));
+        var header = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 2, RowCount = 1 };
+        header.ColumnStyles.Add(new ColumnStyle(SizeType.Percent, 100F));
+        header.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 120F));
         var heading = new Label
         {
             Dock = DockStyle.Fill,
@@ -212,6 +215,10 @@ internal sealed class WinterResearchTab
             Text = "Winter research · browse genealogy records and keep notes linked to people",
             TextAlign = ContentAlignment.MiddleLeft
         };
+        var exportButton = new Button { Dock = DockStyle.Fill, Text = "Export", Margin = new Padding(6, 2, 0, 2) };
+        exportButton.Click += (_, _) => ExportWinterResearchData();
+        header.Controls.Add(heading, 0, 0);
+        header.Controls.Add(exportButton, 1, 0);
         var body = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 3, RowCount = 1 };
         body.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 290F));
         body.ColumnStyles.Add(new ColumnStyle(SizeType.Absolute, 480F));
@@ -220,10 +227,37 @@ internal sealed class WinterResearchTab
         body.Controls.Add(BuildNotesPanel(), 1, 0);
         body.Controls.Add(BuildRecordsPanel(), 2, 0);
         _statusLabel = new Label { Dock = DockStyle.Fill, TextAlign = ContentAlignment.MiddleLeft };
-        root.Controls.Add(heading, 0, 0);
+        root.Controls.Add(header, 0, 0);
         root.Controls.Add(body, 0, 1);
         root.Controls.Add(_statusLabel, 0, 2);
         return root;
+    }
+
+    private void ExportWinterResearchData()
+    {
+        const string exportDirectory = @"E:\14";
+        try
+        {
+            if (_statePath == null) throw new InvalidOperationException("Winter research storage locations have not been initialized.");
+            _saveTimer.Stop();
+            PersistStateAndNotes();
+            Directory.CreateDirectory(exportDirectory);
+            string stateDestination = Path.Combine(exportDirectory, "winter-tab-state.json");
+            File.Copy(_statePath, stateDestination, true);
+
+            foreach (ResearchRecord record in _records)
+                File.WriteAllText(Path.Combine(exportDirectory, record.FileName), record.Json);
+
+            RefreshStateViewerIfVisible();
+            string message = $"Exported winter-tab-state.json and {_records.Count} tracker JSON record(s) to {exportDirectory}.";
+            UpdateStatus(message);
+            MessageBox.Show(_owner, message, "Winter research export", MessageBoxButtons.OK, MessageBoxIcon.Information);
+        }
+        catch (Exception ex) when (ex is IOException or UnauthorizedAccessException or InvalidOperationException or JsonException)
+        {
+            UpdateStatus("Winter research export failed: " + ex.Message);
+            MessageBox.Show(_owner, ex.Message, "Winter research export error", MessageBoxButtons.OK, MessageBoxIcon.Error);
+        }
     }
 
     private Control BuildPeoplePanel()
