@@ -592,6 +592,7 @@ namespace Pedigree
         {
             InitializeView();
             InitializeEncryptedRelativesResearchTab();
+            WinterResearchTab.AddTo(tabControl, this);
             CreateExperimentalView();
             tabControl.TabPages.Remove(mainTabPage);
             tabControl.SelectedTab = experimentalTabPage;

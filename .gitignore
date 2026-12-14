@@ -360,4 +360,9 @@ MigrationBackup/
 .ionide/
 
 # Fody - auto-generated XML schema
+
+# Private genealogy source data and local research notes
+/GenealogyRecordTracker/
+/winter-notes.json
+/winter-tab-state.json
 FodyWeavers.xsd
